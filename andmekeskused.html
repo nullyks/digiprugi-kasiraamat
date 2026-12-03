@@ -41,7 +41,7 @@
           <p class="lead"><a href="index.html#pilv">Pilves</a> olevad failid asuvad füüsilistes andmekeskustes. Serverid ja võrguseadmed vajavad elektrit ning eraldavad soojust. Mõju sõltub muu hulgas elektri päritolust, jahutusviisist ja asukohast.</p>
           <aside class="stat" aria-label="Võtmenumber">
             <strong class="stat-value">1,5%</strong>
-            <p>maailma elektritarbimisest kulus Rahvusvahelise Energiaagentuuri hinnangul 2024. aastal andmekeskustele.</p>
+            <p>maailma elektritarbimisest kulus Rahvusvahelise Energiaagentuuri hinnangul 2024. aastal andmekeskustele ehk ligikaudu 415 TWh.</p>
             <a href="https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai">Allikas: Rahvusvaheline Energiaagentuur (2025)</a>
           </aside>
         </div>
@@ -51,6 +51,7 @@
       </section>
       <nav class="on-page" aria-label="Sellel teemalehel">
         <ul class="nav-list" role="list">
+          <li><a href="#uuringud">Uuringud ja arvud</a></li>
           <li><a href="#faktid">Kas teadsid?</a></li>
           <li><a href="#skeem">Kuhu kulub?</a></li>
           <li><a href="#soovitused">Mida teha?</a></li>
@@ -60,6 +61,50 @@
         </ul>
       </nav>
     </div>
+    <section class="topic-section" id="uuringud" aria-labelledby="uuringute-pealkiri">
+      <div class="wrap">
+        <div class="research-heading">
+          <h2 id="uuringute-pealkiri">Uuringud ja arvud</h2>
+          <p>Andmekeskuse keskkonnamõju kirjeldamiseks sobivad eri mõõdikud. Elektrikulu näitab taristu ulatust, veekulu aitab hinnata koormust konkreetses asukohas ning heide sõltub muu hulgas elektri tootmise viisist.</p>
+        </div>
+        <div class="research-grid">
+          <div class="article-copy">
+            <h3>Elektritarbimine maailmas</h3>
+            <p>Rahvusvahelise Energiaagentuuri 2025. aasta aruande järgi tarbisid andmekeskused 2024. aastal ligikaudu 415 TWh elektrit ehk umbes 1,5% maailma elektritarbimisest. Aruande põhistsenaariumis jõuab tarbimine 2030. aastal umbes 945 TWh-ni. See oleks 530 TWh rohkem ja umbes 2,3 korda 2024. aasta tase. Prognoos sõltub muu hulgas tehisaru kasutuse kasvust ja riistvara tõhususest.</p>
+            <p>Sama aruanne toob <a href="https://www.iea.org/reports/energy-and-ai/energy-supply-for-ai">elektri pakkumise peatükis</a> 2024. aasta kohta välja ka 460 TWh. See arv kirjeldab andmekeskuste varustamiseks vajalikku elektritootmist. Joonisel on mõlema aasta puhul kasutatud sama mõõdikut, andmekeskuste elektritarbimist.</p>
+          </div>
+          <div class="chart-stack">
+            <figure class="data-figure">
+              <figcaption>Andmekeskuste elektritarbimine maailmas</figcaption>
+              <p class="data-context">2024. aasta hinnang ja 2030. aasta põhistsenaarium. Teravatt-tundides (TWh).</p>
+              <ul class="data-bars" role="list">
+                <li>
+                  <div class="data-label"><span>2024 · hinnang</span><strong>415 TWh</strong></div>
+                  <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 41.500%"></span></div>
+                </li>
+                <li>
+                  <div class="data-label"><span>2030 · prognoos</span><strong>945 TWh</strong></div>
+                  <div class="data-track" aria-hidden="true"><span class="data-bar estimate" style="--share: 94.500%"></span></div>
+                </li>
+              </ul>
+              <div class="data-scale" aria-hidden="true"><span>0</span><span>1000 TWh</span></div>
+              <p class="data-source"><a href="https://www.iea.org/reports/energy-and-ai/executive-summary">Rahvusvaheline Energiaagentuur (2025), kokkuvõte</a></p>
+            </figure>
+          </div>
+          <div class="article-copy">
+            <h3>Miks võivad samad arvutused vajada eri koguses vett?</h3>
+            <p>Lei ja kaasautorid hindasid veekulu serveri tööülesande kohta. Uuritud tingimustes erines hinnanguline veekulu ühe arvutustöö kohta üle 10 000 korra. Seda mõjutasid nii üle tuhande korra erinevad veekulud serverielektri kilovatt-tunni kohta kui ka ligikaudu kümnekordne erinevus serverite arvutustõhususes.</p>
+            <p>Selles arvestuses võib vett kuluda vahetult andmekeskuse jahutamiseks või kaudselt elektri tootmiseks. Veega jahutava andmekeskuse kohaliku mõju mõistmiseks on vaja teada ka seda, kui palju vett võetakse, kui suur osa sellest aurustub või muul moel süsteemist lahkub ning milline on veevaru samal aastaajal.</p>
+            <p><a href="https://doi.org/10.1016/j.resconrec.2025.108310">Lei jt (2025), töökoormuse veekasutuse analüüs</a></p>
+          </div>
+        </div>
+        <div class="research-example">
+          <h3>Kaks pilveteenust sama õppetöö jaoks</h3>
+          <p>Kui kaks teenust suudavad hoida sama arvu failivarukoopiaid ja töödelda sama hulga päringuid, võrdle näitajaid sama mahu ning ajavahemiku kohta. Küsi, millises piirkonnas andmeid hoitakse, kas teenus esitab elektritarbimist ning kuidas ta käsitleb kohapealset ja elektritootmisega seotud veekulu.</p>
+          <p>Näiteks võib õppevideo arhiiv vajada harva loetavate failide jaoks teistsugust salvestusviisi kui iga päev muudetav rühmatöö kaust. Andmete säilitamise ja varundamise kord aitab valida sobiva taseme, sest tehniline tõhusus ja nõutud ligipääs peavad kokku sobima.</p>
+        </div>
+      </div>
+    </section>
     <section class="topic-section soft" id="faktid" aria-labelledby="faktide-pealkiri">
       <div class="wrap">
         <h2 id="faktide-pealkiri">Kas teadsid?</h2>
@@ -189,6 +234,7 @@
                 <li><span lang="en">Lei, N., Lu, J., Shehabi, A., &amp; Masanet, E. (2025). The water use of data center workloads: A review and assessment of key determinants. <cite>Resources, Conservation and Recycling, 219, 108310.</cite></span><br><a class="reference-link" href="https://doi.org/10.1016/j.resconrec.2025.108310">https://doi.org/10.1016/j.resconrec.2025.108310</a></li>
                 <li><span lang="en">Siddik, M. A. B., Shehabi, A., &amp; Marston, L. (2021). The environmental footprint of data centers in the United States. <cite>Environmental Research Letters, 16(6), 064017.</cite></span><br><a class="reference-link" href="https://doi.org/10.1088/1748-9326/abfba1">https://doi.org/10.1088/1748-9326/abfba1</a></li>
                 <li><span lang="en">Güngül, M., Gökçül, C., &amp; Eicker, U. (2023). Sustainability analysis of zero energy consumption data centers with free cooling, waste heat reuse and renewable energy systems: A feasibility study. <cite>Energy, 262, 125495.</cite></span><br><a class="reference-link" href="https://doi.org/10.1016/j.energy.2022.125495">https://doi.org/10.1016/j.energy.2022.125495</a></li>
+                <li><span lang="en">International Energy Agency. (2025). Energy and AI. <cite>Peatükk „Energy supply for AI“.</cite></span><br><a class="reference-link" href="https://www.iea.org/reports/energy-and-ai/energy-supply-for-ai">https://www.iea.org/reports/energy-and-ai/energy-supply-for-ai</a></li>
               </ul></div>
             </details>
         </div>

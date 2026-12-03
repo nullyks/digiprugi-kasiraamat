@@ -51,6 +51,7 @@
       </section>
       <nav class="on-page" aria-label="Sellel teemalehel">
         <ul class="nav-list" role="list">
+          <li><a href="#uuringud">Uuringud ja arvud</a></li>
           <li><a href="#faktid">Kas teadsid?</a></li>
           <li><a href="#skeem">Kuhu kulub?</a></li>
           <li><a href="#soovitused">Mida teha?</a></li>
@@ -60,6 +61,50 @@
         </ul>
       </nav>
     </div>
+    <section class="topic-section" id="uuringud" aria-labelledby="uuringute-pealkiri">
+      <div class="wrap">
+        <div class="research-heading">
+          <h2 id="uuringute-pealkiri">Uuringud ja arvud</h2>
+          <p>Ühe tehisarupäringu kulu saab hinnata ainult koos mudeli, ülesande ja töötingimustega. Uuringutes võimaldab võrreldav ühik näha, kui palju mõjutab energiakulu näiteks pikem arvutamine või teistsugune väljund.</p>
+        </div>
+        <div class="research-grid">
+          <div class="article-copy">
+            <h3>Kui palju muudab pikem arvutamine?</h3>
+            <p>Oviedo ja kaasautorid modelleerisid suurte, enam kui 200 miljardi parameetriga mudelite käitamist H100-kiirenditega serverites. Tavapärase päringu hinnanguline mediaan oli 0,31 Wh. Kui arvutus oli stsenaariumis 15 korda pikem, tõusis mediaan 3,91 Wh-ni ehk peaaegu 13-kordseks.</p>
+            <p>Tavalise päringu hinnangute keskmine pool jäi vahemikku 0,16–0,60 Wh ja pikema arvutuse puhul 2,15–7,05 Wh. Need vahemikud ulatuvad 25. protsentiilist 75. protsentiilini. Hinnangud kirjeldavad mudeli kasutusaegset elektrikulu uuringu eeldustel. Mudeli treenimine ja riistvara tootmine on eraldi arvestuse osad.</p>
+          </div>
+          <div class="chart-stack">
+            <figure class="data-figure">
+              <figcaption>Tehisaru energiakulu ühe päringu kohta</figcaption>
+              <p class="data-context">H100-kiirenditega serverites kasutatud suurte mudelite stsenaariumide mediaan. Vatt-tundides (Wh).</p>
+              <ul class="data-bars" role="list">
+                <li>
+                  <div class="data-label"><span>Tavapärane päring</span><strong>0,31 Wh</strong></div>
+                  <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 7.750%"></span></div>
+                </li>
+                <li>
+                  <div class="data-label"><span>Pikem arvutus</span><strong>3,91 Wh</strong></div>
+                  <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 97.750%"></span></div>
+                </li>
+              </ul>
+              <div class="data-scale" aria-hidden="true"><span>0</span><span>4 Wh</span></div>
+              <p class="data-source"><a href="https://arxiv.org/abs/2509.20241">Oviedo jt (2026), uuringu kokkuvõte</a></p>
+            </figure>
+          </div>
+          <div class="article-copy">
+            <h3>Miks võrrelda sama ülesannet?</h3>
+            <p>Luccioni ja kaasautorid mõõtsid eri ülesannete energiakulu 1000 töötluse kohta. Uuritud mudelitel kulus selleks teksti liigitamisel keskmiselt 0,002 kWh, teksti genereerimisel 0,047 kWh ja pildi genereerimisel 2,907 kWh. Pildi genereerimise keskmine oli selles katses umbes 62 korda suurem kui teksti genereerimisel. Pildimudelite energiakulu hajuvus oli suur, seega sõltus tulemus sellest, millist mudelit kasutati.</p>
+            <p>Mahuka arvutuse mõju sõltub ka sellest, kus ja millal see tehakse. Li ja kaasautorite uurimuses võeti arvesse vett, mida kulub kohapeal serverite jahutamiseks ja kaudselt elektri tootmiseks. Seepärast tasub lugeda veekulu hinnanguga koos selle asukoha, aja ja mudeli eeldusi.</p>
+            <p><a href="https://arxiv.org/abs/2311.16863">Luccioni, Jernite ja Strubell (2024), võrdlusülesannete uuring</a></p>
+          </div>
+        </div>
+        <div class="research-example">
+          <h3>Kümne artikli kokkuvõtte asemel otsi kolme vastust</h3>
+          <p>Kui seminariks on vaja leida artiklitest kasutatud meetod, valimi suurus ja põhitulemus, alusta kokkuvõtetest ja meetodiosadest. Kui kasutad tehisaru, palu anda need kolm välja tabelina, töödelda ainult vajalikku teksti ning viidata väite aluseks olevale lõigule. Seejärel kontrolli tabelit artiklitest.</p>
+          <p>Sama arvestusühiku mõistmiseks korruta uuringu mediaan näiteks saja päringuga. Saad 31 Wh tavapäraste või 391 Wh pikemate päringute kohta. See arvutus näitab mahu mõju valitud stsenaariumis. Teenuse tegeliku energiakulu hindamiseks on vaja selle konkreetseid andmeid.</p>
+        </div>
+      </div>
+    </section>
     <section class="topic-section soft" id="faktid" aria-labelledby="faktide-pealkiri">
       <div class="wrap">
         <h2 id="faktide-pealkiri">Kas teadsid?</h2>

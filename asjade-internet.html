@@ -51,6 +51,7 @@
       </section>
       <nav class="on-page" aria-label="Sellel teemalehel">
         <ul class="nav-list" role="list">
+          <li><a href="#uuringud">Uuringud ja arvud</a></li>
           <li><a href="#faktid">Kas teadsid?</a></li>
           <li><a href="#skeem">Kuhu kulub?</a></li>
           <li><a href="#soovitused">Mida teha?</a></li>
@@ -60,6 +61,65 @@
         </ul>
       </nav>
     </div>
+    <section class="topic-section" id="uuringud" aria-labelledby="uuringute-pealkiri">
+      <div class="wrap">
+        <div class="research-heading">
+          <h2 id="uuringute-pealkiri">Uuringud ja arvud</h2>
+          <p>Ühendatud anduri energiakulu oleneb sellest, kui kaua seade mõõdab, andmeid töötleb, raadiosignaali saadab ja puhkeolekus ootab. Väiksed seadistuserinevused korduvad kogu seadme tööaja vältel.</p>
+        </div>
+        <div class="research-grid">
+          <div class="article-copy">
+            <h3>Raadioside seadistuse mõju</h3>
+            <p>Barbosa ja kaasautorid modelleerisid LoRa-anduri tööd 730 tunni vältel, kui andur saatis 20 andmepaketti päevas. Nad võrdlesid kuut raadioside seadistust väärtustega SF7 kuni SF12. SF ehk hajutustegur mõjutab raadiosignaali saatmise kestust. Hinnanguline energiakulu tõusis 15,6 džaulilt (SF7) 133,6 džaulini (SF12).</p>
+            <p>Mudelis vastas madalama hajutusteguriga seade ligikaudu 3,39 nanogrammile CO₂-le paketi kohta. Suurema hajutusteguri puhul oli vastav hinnang 28,98 nanogrammi. Need arvud arvestavad andurisõlme tööd valitud tingimustel. Võrgu lüüsi, andmekeskust ja riistvara tootmist tuleb süsteemi olelusringi analüüsis eraldi arvestada.</p>
+          </div>
+          <div class="chart-stack">
+            <figure class="data-figure">
+              <figcaption>LoRa-anduri energiakulu eri raadioside seadistustega</figcaption>
+              <p class="data-context">Mudeli hinnang 730 tunni ja 20 paketi kohta päevas. Džaulides (J).</p>
+              <ul class="data-bars" role="list">
+                <li>
+                  <div class="data-label"><span>SF7</span><strong>15,6 J</strong></div>
+                  <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 11.143%"></span></div>
+                </li>
+                <li>
+                  <div class="data-label"><span>SF8</span><strong>19,4 J</strong></div>
+                  <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 13.857%"></span></div>
+                </li>
+                <li>
+                  <div class="data-label"><span>SF9</span><strong>27,0 J</strong></div>
+                  <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 19.286%"></span></div>
+                </li>
+                <li>
+                  <div class="data-label"><span>SF10</span><strong>42,3 J</strong></div>
+                  <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 30.214%"></span></div>
+                </li>
+                <li>
+                  <div class="data-label"><span>SF11</span><strong>72,7 J</strong></div>
+                  <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 51.929%"></span></div>
+                </li>
+                <li>
+                  <div class="data-label"><span>SF12</span><strong>133,6 J</strong></div>
+                  <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 95.429%"></span></div>
+                </li>
+              </ul>
+              <div class="data-scale" aria-hidden="true"><span>0</span><span>140 J</span></div>
+              <p class="data-source"><a href="https://doi.org/10.1002/dac.70602">Barbosa jt (2026), joonis 6a</a></p>
+            </figure>
+          </div>
+          <div class="article-copy">
+            <h3>Saata tihti või harva?</h3>
+            <p>Sama uurimus võrdles stsenaariume 5, 10 ja 20 paketiga päevas. Harvem saatmine kulutas aja jooksul vähem energiat ning pikendas seadme tööiga. Samas jaotus puhkeolekus kulunud energia väiksema hulga pakettide vahel, mistõttu oli ühe paketi kohta arvutatud kulu mõnes olukorras suurem.</p>
+            <p>Esimese näitaja järgi otsustad, kui suureks kujuneb seadme koormus tervikuna. Teise abil saad võrrelda ühenduse tõhusust ühe saadetise kohta. Näiteks hoone temperatuuri juhtimisel loeb ka see, kui kiiresti peab süsteem kõrvalekalde avastama ja kui töökindel peab side olema.</p>
+          </div>
+        </div>
+        <div class="research-example">
+          <h3>Temperatuuriandur õpperuumis</h3>
+          <p>Oletame, et ruumi andur mõõdab temperatuuri iga viie minuti järel. Kui kütet juhitakse veerandtunni kaupa, saab ta edastada kolm mõõtetulemust koos. Nii väheneb saatmiskordade arv 12-lt neljale tunnis. Mõõtesagedus jääb samaks.</p>
+          <p>Enne seadistuse muutmist kontrolli, kas andur peab ootamatu temperatuurimuutuse korral saatma kohe häire ning kas ühendus püsib usaldusväärne. Ülesande jaoks sobivat seadistust saab hinnata näiteks saabunud mõõtmiste osakaalu, reageerimisaja ja aku tööea järgi.</p>
+        </div>
+      </div>
+    </section>
     <section class="topic-section soft" id="faktid" aria-labelledby="faktide-pealkiri">
       <div class="wrap">
         <h2 id="faktide-pealkiri">Kas teadsid?</h2>
