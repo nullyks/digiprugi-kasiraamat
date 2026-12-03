@@ -26,43 +26,22 @@
     </div>
   </header>
   <main id="sisu" tabindex="-1">
-    <section class="wrap home-hero" aria-labelledby="avaleht">
-      <div>
-        <p class="eyebrow">Üliõpilastele ja töötajatele</p>
-        <h1 id="avaleht">Digiprügi <span>käsiraamat</span></h1>
-        <p class="lead">Mis juhtub failide, videote ja seadmetega, kui me neid enam ei kasuta? Õpi tundma digitegevuse keskkonnamõju ja leia praktilisi viise oma digijalajälje vähendamiseks.</p>
-        <div class="actions">
-          <a class="button" href="#teemad">Vali teema</a>
-          <a class="secondary" href="#mida-teha">Alusta kolmest sammust</a>
+    <div class="hero-band">
+      <section class="wrap home-hero" aria-labelledby="avaleht">
+        <div>
+          <p class="eyebrow">Üliõpilastele ja töötajatele</p>
+          <h1 id="avaleht">Digiprügi <span>käsiraamat</span></h1>
+          <p class="lead">Mis juhtub failide, videote ja seadmetega, kui me neid enam ei kasuta? Õpi tundma digitegevuse keskkonnamõju ja leia praktilisi viise oma digijalajälje vähendamiseks.</p>
+          <div class="actions">
+            <a class="button" href="#teemad">Vali teema</a>
+            <a class="secondary" href="#mida-teha">Alusta kolmest sammust</a>
+          </div>
         </div>
-      </div>
-<div class="hero-art" aria-hidden="true">
-          <svg viewBox="0 0 560 460" xmlns="http://www.w3.org/2000/svg" focusable="false">
-            <defs>
-              <pattern id="diagonaal" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-                <path d="M0 0v9" stroke="#d0043c" stroke-width="2"/>
-              </pattern>
-            </defs>
-            <circle cx="335" cy="220" r="161" fill="#d0043c"/>
-            <path fill="url(#diagonaal)" d="M56 228h188v175H56z"/>
-            <path fill="none" stroke="#181517" d="M43 69h72m-36-36v72M477 377h62m-31-31v62"/>
-            <path fill="none" stroke="#181517" stroke-width="2" d="M104 264h108v-52h50m75 48h79v-77h53"/>
-            <circle cx="104" cy="264" r="5" fill="#fff" stroke="#181517" stroke-width="2"/>
-            <circle cx="469" cy="183" r="5" fill="#fff" stroke="#181517" stroke-width="2"/>
-            <g stroke="#181517" stroke-width="2">
-              <path d="M142 136h116l34 34v131H142z" fill="#f9e9ee"/>
-              <path d="M170 112h116l34 34v131H170z" fill="#fff"/>
-              <path d="M286 112v34h34" fill="none"/>
-              <path d="M197 175h95m-95 21h95m-95 21h63" fill="none"/>
-              <path d="M318 225h121v112H318z" fill="#fff"/>
-              <path d="M336 245h85v21h-85zm0 28h85v21h-85zm0 28h85v15h-85z" fill="none"/>
-              <path d="M346 255h8m-8 28h8m-8 26h8" stroke="#d0043c"/>
-            </g>
-            <circle cx="457" cy="104" r="13" fill="#fff" stroke="#181517" stroke-width="2"/>
-            <circle cx="98" cy="354" r="13" fill="#d0043c"/>
-          </svg>
-        </div>
-    </section>
+        <figure class="hero-art">
+          <img src="assets/illustrations/digitaristu.png" alt="Sülearvuti, andmekandja ja trükkplaat tööpinnal." width="880" height="660" fetchpriority="high">
+        </figure>
+      </section>
+    </div>
     <section class="section soft" id="teemad" aria-labelledby="teemade-pealkiri">
       <div class="wrap">
         <div class="section-heading">
@@ -72,52 +51,91 @@
         <ul class="topic-grid" role="list">
           <li>
             <a class="topic-card" href="e-post.html">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg>
-              <strong>E-post</strong>
-              <span>Vähem tarbetuid kirju, manuseid ja koopiaid.</span>
+              <img src="assets/illustrations/e-post.png" class="topic-card-image" alt="" width="480" height="480" loading="lazy" decoding="async">
+              <span class="topic-card-copy">
+                <strong>E-post</strong>
+                <span class="topic-card-description">Vähem tarbetuid kirju, manuseid ja koopiaid.</span>
+              </span>
             </a>
           </li>
           <li>
             <a class="topic-card" href="videod.html">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m10 9 5 3-5 3z"/></svg>
-              <strong>Videod</strong>
-              <span>Voogedastus, veebikoosolekud ja videokvaliteet.</span>
+              <img src="assets/illustrations/videod.png" class="topic-card-image" alt="" width="480" height="480" loading="lazy" decoding="async">
+              <span class="topic-card-copy">
+                <strong>Videod</strong>
+                <span class="topic-card-description">Voogedastus, veebikoosolekud ja videokvaliteet.</span>
+              </span>
             </a>
           </li>
           <li>
             <a class="topic-card" href="sotsiaalmeedia.html">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 4h18v13H9l-4 4v-4H3zM7 9h10M7 13h7"/></svg>
-              <strong>Sotsiaalmeedia</strong>
-              <span>Vähem automaatesitust ja teadlikum sisujagamine.</span>
+              <img src="assets/illustrations/sotsiaalmeedia.png" class="topic-card-image" alt="" width="480" height="480" loading="lazy" decoding="async">
+              <span class="topic-card-copy">
+                <strong>Sotsiaalmeedia</strong>
+                <span class="topic-card-description">Vähem automaatesitust ja teadlikum sisujagamine.</span>
+              </span>
             </a>
           </li>
           <li>
             <a class="topic-card" href="andmekeskused.html">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="7" rx="1"/><rect x="3" y="13" width="18" height="7" rx="1"/><path d="M7 7.5h2m-2 9h2m5-9h3m-3 9h3"/></svg>
-              <strong>Andmekeskused</strong>
-              <span>Mis jääb pilvesalvestuse, serverite ja jahutuse taha?</span>
+              <img src="assets/illustrations/andmekeskused.png" class="topic-card-image" alt="" width="480" height="480" loading="lazy" decoding="async">
+              <span class="topic-card-copy">
+                <strong>Andmekeskused</strong>
+                <span class="topic-card-description">Mis jääb pilvesalvestuse, serverite ja jahutuse taha?</span>
+              </span>
             </a>
           </li>
           <li>
             <a class="topic-card" href="tehisintellekt.html">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6" y="6" width="12" height="12" rx="1"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4m-12-5h4v4h-4z"/></svg>
-              <strong>Tehisintellekt</strong>
-              <span>Vali ülesandele sobiv mudel ja väljund.</span>
+              <img src="assets/illustrations/tehisintellekt.png" class="topic-card-image" alt="" width="480" height="480" loading="lazy" decoding="async">
+              <span class="topic-card-copy">
+                <strong>Tehisintellekt</strong>
+                <span class="topic-card-description">Vali ülesandele sobiv mudel ja väljund.</span>
+              </span>
             </a>
           </li>
           <li>
             <a class="topic-card" href="asjade-internet.html">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="2"/><circle cx="5" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m6.5 6.5 4 4m3 3 4 4m0-11-4 4m-3 3-4 4"/></svg>
-              <strong>Asjade internet</strong>
-              <span>Nutikate seadmete andmevahetus ja kasutusiga.</span>
+              <img src="assets/illustrations/asjade-internet.png" class="topic-card-image" alt="" width="480" height="480" loading="lazy" decoding="async">
+              <span class="topic-card-copy">
+                <strong>Asjade internet</strong>
+                <span class="topic-card-description">Nutikate seadmete andmevahetus ja kasutusiga.</span>
+              </span>
             </a>
           </li>
           <li>
             <a class="topic-card" href="e-jaatmed.html">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 5H5V2m0 3a9 9 0 0 1 15 4M16 19h3v3m0-3A9 9 0 0 1 4 15"/><rect x="9" y="7" width="6" height="10" rx="1"/><path d="M11 14.5h2"/></svg>
-              <strong>E-jäätmed</strong>
-              <span>Kasuta kauem, paranda ja anna seade õigesse kohta.</span>
+              <img src="assets/illustrations/e-jaatmed.png" class="topic-card-image" alt="" width="480" height="480" loading="lazy" decoding="async">
+              <span class="topic-card-copy">
+                <strong>E-jäätmed</strong>
+                <span class="topic-card-description">Kasuta kauem, paranda ja anna seade õigesse kohta.</span>
+              </span>
             </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="section steps-section" id="mida-teha" aria-labelledby="sammude-pealkiri">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="sammude-pealkiri">Kolm sammu, mida saad kohe teha</h2>
+          <p>Vali samm, mis sobib sinu õppe- või tööpäevaga.</p>
+        </div>
+        <ul class="quick-list" role="list">
+          <li>
+            <h3>Kasuta seadet kauem</h3>
+            <p>Uuri parandamise võimalust ja anna töökorras seade edasi, kui sa seda enam ei vaja.</p>
+            <a href="e-jaatmed.html#soovitused">Seadmete hooldus ja korduskasutus</a>
+          </li>
+          <li>
+            <h3>Jaga linki</h3>
+            <p>Hoia rühmatöö üks versioon ühises kaustas ning jaga seda uute manuste saatmise asemel lingina.</p>
+            <a href="e-post.html#soovitused">Soovitused e-posti kasutamiseks</a>
+          </li>
+          <li>
+            <h3>Vaata vajalikus kvaliteedis</h3>
+            <p>Vali eraldusvõime, mis teeb olulised detailid loetavaks. Kui vajad ainult heli, kasuta helisalvestist.</p>
+            <a href="videod.html#soovitused">Soovitused videote vaatamiseks</a>
           </li>
         </ul>
       </div>
@@ -178,31 +196,6 @@
             <dd>Kasutuselt kõrvaldatud elektri- ja elektroonikaseadmed, näiteks vanad telefonid ja arvutid.</dd>
           </div>
         </dl>
-      </div>
-    </section>
-    <section class="section soft" id="mida-teha" aria-labelledby="sammude-pealkiri">
-      <div class="wrap">
-        <div class="section-heading">
-          <h2 id="sammude-pealkiri">Kolm sammu, mida saad kohe teha</h2>
-          <p>Vali samm, mis sobib sinu õppe- või tööpäevaga.</p>
-        </div>
-        <ul class="quick-list" role="list">
-          <li>
-            <h3>Kasuta seadet kauem</h3>
-            <p>Uuri parandamise võimalust ja anna töökorras seade edasi, kui sa seda enam ei vaja.</p>
-            <a href="e-jaatmed.html#soovitused">Seadmete hooldus ja korduskasutus</a>
-          </li>
-          <li>
-            <h3>Jaga linki</h3>
-            <p>Hoia rühmatöö üks versioon ühises kaustas ning jaga seda uute manuste saatmise asemel lingina.</p>
-            <a href="e-post.html#soovitused">Soovitused e-posti kasutamiseks</a>
-          </li>
-          <li>
-            <h3>Vaata vajalikus kvaliteedis</h3>
-            <p>Vali eraldusvõime, mis teeb olulised detailid loetavaks. Kui vajad ainult heli, kasuta helisalvestist.</p>
-            <a href="videod.html#soovitused">Soovitused videote vaatamiseks</a>
-          </li>
-        </ul>
       </div>
     </section>
     <section class="section about" id="projektist" aria-labelledby="projekti-pealkiri">
