@@ -1,7 +1,6 @@
 function revealLinkedTerm() {
   const term = document.getElementById(location.hash.slice(1));
   if (term instanceof HTMLDetailsElement && term.closest(".glossary")) {
-    term.closest(".glossary-list").open = true;
     term.open = true;
     requestAnimationFrame(() => term.scrollIntoView({ block: "start" }));
   }

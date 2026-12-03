@@ -185,8 +185,6 @@ p + p { margin-top: 1em; }
 .quick-list a { display: inline-block; margin-top: .55rem; }
 .quick-list p { color: var(--muted); }
 .glossary { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .55rem; align-items: start; }
-.glossary-list > summary { border: 1px solid var(--line); background: var(--soft); color: var(--red-dark); }
-.glossary-list[open] > summary { margin-bottom: .65rem; }
 .glossary details { border: 1px solid var(--line); background: var(--paper); }
 .glossary details:target { outline: 2px solid var(--red); outline-offset: 2px; }
 .glossary summary { color: var(--red-dark); font: 1.15rem/1.25 var(--serif); }
@@ -220,7 +218,7 @@ p + p { margin-top: 1em; }
   background: var(--paper);
 }
 .fact-grid details { border-top: 2px solid var(--red-dark); }
-.fact-grid summary, .flow summary, .accordion summary, .glossary summary, .glossary-list > summary {
+.fact-grid summary, .flow summary, .accordion summary, .glossary summary {
   position: relative;
   display: flex;
   align-items: center;
@@ -230,7 +228,7 @@ p + p { margin-top: 1em; }
   font-weight: 700;
 }
 summary::-webkit-details-marker { display: none; }
-.fact-grid summary::after, .flow summary::after, .accordion summary::after, .glossary summary::after, .glossary-list > summary::after {
+.fact-grid summary::after, .flow summary::after, .accordion summary::after, .glossary summary::after {
   content: "";
   position: absolute;
   right: 1.15rem;
