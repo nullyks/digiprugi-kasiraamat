@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <style>
+    .line, .light, .accent, .red { fill: none; stroke: #303941; stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; }
+    .light { fill: #fff; }
+    .accent { stroke: #b30032; }
+    .red { fill: #b30032; stroke: none; }
+  </style>
+  <rect width="800" height="400" fill="#e4eaf0"/>
+
+  <circle cx="490" cy="193" r="123" fill="#d2dde6"/>
+  <path d="M80 308h637M180 96h120m175 8h140M126 252h499" fill="none" stroke="#b3bfca" stroke-width="2"/>
+  <path d="M188 163h162l57 43h195M493 134v44" fill="none" stroke="#b30032" stroke-width="2.5" stroke-dasharray="6 8"/>
+  <circle cx="188" cy="163" r="5" fill="#b30032"/>
+  <circle cx="602" cy="206" r="5" fill="#b30032"/>
+  <g class="line" transform="translate(123 86) scale(1.18)"><path class="light" d="M9 29h40l10 10h52v53H9z"/><path d="M9 29V15h42l11 12h49v12"/><path class="accent" d="M36 63h48"/></g>
+  <g class="line" transform="translate(246 145) scale(2.02)"><path class="light" d="M16 19h89v63H16zM16 82h89l12 15H4z"/><path d="M47 89h27"/><path class="accent" d="M33 53h21m-21 12h45"/></g>
+  <g class="line" transform="translate(526 106) scale(1.7)"><rect class="light" x="18" y="8" width="85" height="92" rx="4"/><path d="M18 39h85M18 68h85M31 24h18m-18 29h18m-18 29h18"/><circle class="red" cx="87" cy="24" r="3"/><circle class="red" cx="87" cy="53" r="3"/><circle class="red" cx="87" cy="82" r="3"/></g>
+  <g class="line" transform="translate(459 235) scale(0.78)"><rect class="light" x="25" y="17" width="72" height="72" rx="4"/><path d="M40 7v10M61 7v10M82 7v10M40 89v10m21-10v10m21-10v10M15 31h10m-10 22h10m-10 22h10m72-44h10M97 53h10M97 75h10"/><path class="accent" d="M46 39h30v28H46z"/></g>
+</svg>

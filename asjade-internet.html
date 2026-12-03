@@ -8,6 +8,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/tlu-logo.svg">
   <link rel="stylesheet" href="assets/styles.css">
   <script src="assets/quiz.js" defer></script>
+  <script src="assets/reader.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#sisu">Liigu põhisisu juurde</a>
@@ -35,25 +36,24 @@
         </ol>
       </nav>
       <section class="topic-hero" aria-labelledby="teema">
-        <div>
+        <div class="topic-title">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="2"/><circle cx="5" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m6.5 6.5 4 4m3 3 4 4m0-11-4 4m-3 3-4 4"/></svg>
           <h1 id="teema">Asjade internet</h1>
-          <p class="lead">Nutikellad, termostaadid ja hooneandurid koguvad ning jagavad andmeid. Ühe seadme energiakulu võib olla väike. Suure võrgu mõju kujuneb seadmete arvust, andmeedastusest ja kogu kasutuseast.</p>
-          <aside class="stat" aria-label="Võtmenumber">
-            <strong class="stat-value">8,55 korda</strong>
-            <p>suurem oli ühe andmepaketi hinnanguline CO₂-heide LoRa anduri kahe raadioside seadistuse (SF12 ja SF7) võrdluses.</p>
-            <a href="https://doi.org/10.1002/dac.70602">Allikas: Barbosa jt (2026)</a>
-          </aside>
         </div>
-        <figure class="topic-art">
-          <img src="assets/illustrations/asjade-internet.png" alt="Temperatuuriandur ja traadita võrgu lüüs." width="480" height="480">
-        </figure>
+        <div>
+          <p class="lead">Nutikellad, termostaadid ja hooneandurid koguvad ning jagavad andmeid. Ühe seadme energiakulu võib olla väike. Suure võrgu mõju kujuneb seadmete arvust, andmeedastusest ja kogu kasutuseast.</p>
+        </div>
+        <aside class="stat" aria-label="Võtmenumber">
+          <strong class="stat-value">8,55 korda</strong>
+          <p>suurem oli ühe andmepaketi hinnanguline CO₂-heide LoRa anduri kahe raadioside seadistuse (SF12 ja SF7) võrdluses.</p>
+          <a href="https://doi.org/10.1002/dac.70602">Allikas: Barbosa jt (2026)</a>
+        </aside>
       </section>
       <nav class="on-page" aria-label="Sellel teemalehel">
         <ul class="nav-list" role="list">
+          <li><a href="#skeem">Kuhu kulub?</a></li>
           <li><a href="#uuringud">Uuringud ja arvud</a></li>
           <li><a href="#faktid">Kas teadsid?</a></li>
-          <li><a href="#skeem">Kuhu kulub?</a></li>
           <li><a href="#soovitused">Mida teha?</a></li>
 
           <li><a href="#kontrolli">Kontrolli end</a></li>
@@ -61,6 +61,40 @@
         </ul>
       </nav>
     </div>
+    <section class="topic-section" id="skeem" aria-labelledby="skeemi-pealkiri">
+      <div class="wrap">
+        <h2 id="skeemi-pealkiri">Kuhu kulub?</h2>
+        <p>Ühendatud anduri töö koosneb mõõtmisest, sidepidamisest ja andmete töötlemisest.</p>
+        <figure class="diagram">
+          <img src="assets/illustrations/asjade-internet.svg" alt="Andur, traadita side ja andmeid kuvav teenus." width="800" height="400">
+          <div class="diagram-points" role="group" aria-label="Skeemi osad" hidden>
+            <button type="button" class="diagram-point" style="--diagram-x: 17%" aria-label="1. Andur" aria-controls="skeemi-osa-1" aria-expanded="false">1</button>
+            <button type="button" class="diagram-point" style="--diagram-x: 50%" aria-label="2. Ühendus" aria-controls="skeemi-osa-2" aria-expanded="false">2</button>
+            <button type="button" class="diagram-point" style="--diagram-x: 83%" aria-label="3. Andmeteenus" aria-controls="skeemi-osa-3" aria-expanded="false">3</button>
+          </div>
+        </figure>
+        <ol class="flow" role="list">
+          <li>
+            <details id="skeemi-osa-1">
+              <summary>Andur</summary>
+              <div class="disclosure-body"><p>Andur mõõdab näiteks temperatuuri. Aku või vooluvõrk toidab mõõtmist, andmete töötlemist ja raadiosidet.</p></div>
+            </details>
+          </li>
+          <li>
+            <details id="skeemi-osa-2">
+              <summary>Ühendus</summary>
+              <div class="disclosure-body"><p>Traadita võrk toimetab mõõtmistulemuse lüüsi või vastuvõtjasse. Saatmiskulu sõltub sideviisist, seadistusest ja saatmissagedusest.</p></div>
+            </details>
+          </li>
+          <li>
+            <details id="skeemi-osa-3">
+              <summary>Andmeteenus</summary>
+              <div class="disclosure-body"><p>Tulemused kogutakse ja töödeldakse näiteks juhtpaneelil. Vajalike andmete valik määrab, mida hoitakse ja kui kaua.</p></div>
+            </details>
+          </li>
+        </ol>
+      </div>
+    </section>
     <section class="topic-section" id="uuringud" aria-labelledby="uuringute-pealkiri">
       <div class="wrap">
         <div class="research-heading">
@@ -146,48 +180,44 @@
         </ul>
       </div>
     </section>
-    <section class="topic-section" id="skeem" aria-labelledby="skeemi-pealkiri">
-      <div class="wrap">
-        <h2 id="skeemi-pealkiri">Kuhu kulub?</h2>
-        <p>Ühendatud anduri töö koosneb mõõtmisest, sidepidamisest ja andmete töötlemisest.</p>
-        <ol class="flow" role="list">
-          <li>
-            <details>
-              <summary>Andur</summary>
-              <div class="disclosure-body"><p>Andur mõõdab näiteks temperatuuri. Aku või vooluvõrk toidab mõõtmist, andmete töötlemist ja raadiosidet.</p></div>
-            </details>
-          </li>
-          <li>
-            <details>
-              <summary>Ühendus</summary>
-              <div class="disclosure-body"><p>Traadita võrk toimetab mõõtmistulemuse lüüsi või vastuvõtjasse. Saatmiskulu sõltub sideviisist, seadistusest ja saatmissagedusest.</p></div>
-            </details>
-          </li>
-          <li>
-            <details>
-              <summary>Andmeteenus</summary>
-              <div class="disclosure-body"><p>Tulemused kogutakse ja töödeldakse näiteks juhtpaneelil. Vajalike andmete valik määrab, mida hoitakse ja kui kaua.</p></div>
-            </details>
-          </li>
-        </ol>
-      </div>
-    </section>
     <section class="topic-section soft" id="soovitused" aria-labelledby="soovituste-pealkiri">
       <div class="wrap">
         <h2 id="soovituste-pealkiri">Mida teha?</h2>
-        <div class="accordion">
-            <details>
-              <summary>Hinda, kas ühendust on vaja</summary>
-              <div class="disclosure-body"><p>Enne nutiseadme soetamist sõnasta probleem, mida see lahendab. Uuri, kas sama tulemuse saab olemasoleva seadmega.</p></div>
-            </details>
-            <details>
-              <summary>Kogu vajalikku mõõteinfot</summary>
-              <div class="disclosure-body"><p>Vali kasutusolukorrale sobiv mõõtmis- ja saatmissagedus. Katseta puhkeolekut ajal, mil seade ei pea mõõtma ega andmeid edastama.</p></div>
-            </details>
-            <details>
-              <summary>Kavanda hooldus ja kasutuse lõpp</summary>
-              <div class="disclosure-body"><p>Eelista seadet, mida saab hooldada ja uuendada. Pane kirja, kes seda hooldab ning kuhu seade kasutuse lõppedes antakse.</p></div>
-            </details>
+        <div data-switcher>
+          <div class="switcher-options" role="group" aria-label="Soovitused sihtrühma järgi" hidden>
+            <button type="button" aria-controls="soovituste-vaade-1" aria-pressed="false">Sina kasutajana</button>
+            <button type="button" aria-controls="soovituste-vaade-2" aria-pressed="false">Ülikool</button>
+          </div>
+          <div class="switcher-panel" id="soovituste-vaade-1">
+            <h3>Sina kasutajana</h3>
+            <div class="accordion">
+                <details>
+                  <summary>Hinda, kas ühendust on vaja</summary>
+                  <div class="disclosure-body"><p>Enne nutiseadme soetamist sõnasta probleem, mida see lahendab. Uuri, kas sama tulemuse saab olemasoleva seadmega.</p></div>
+                </details>
+                <details>
+                  <summary>Kogu vajalikku mõõteinfot</summary>
+                  <div class="disclosure-body"><p>Vali kasutusolukorrale sobiv mõõtmis- ja saatmissagedus. Katseta puhkeolekut ajal, mil seade ei pea mõõtma ega andmeid edastama.</p></div>
+                </details>
+                <details>
+                  <summary>Kavanda hooldus ja kasutuse lõpp</summary>
+                  <div class="disclosure-body"><p>Eelista seadet, mida saab hooldada ja uuendada. Pane kirja, kes seda hooldab ning kuhu seade kasutuse lõppedes antakse.</p></div>
+                </details>
+            </div>
+          </div>
+          <div class="switcher-panel" id="soovituste-vaade-2">
+            <h3>Ülikool</h3>
+            <div class="accordion">
+              <details>
+                <summary>Kavanda mõõtmise ja edastamise kord</summary>
+                <p class="disclosure-body">Määra iga anduri jaoks, kui sagedasti on mõõtmist vaja, millal peavad andmed kohale jõudma ja kui kaua neid tuleb säilitada.</p>
+              </details>
+              <details>
+                <summary>Arvesta kogu seadme kasutusajaga</summary>
+                <p class="disclosure-body">Võrdle hangetes hooldatavust, akude vahetamise võimalust ning andurite ja lüüside tarkvaratuge. Planeeri ka seadmete kogumine kasutuse lõpul.</p>
+              </details>
+            </div>
+          </div>
         </div>
       </div>
     </section>

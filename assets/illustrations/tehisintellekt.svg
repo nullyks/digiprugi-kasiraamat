@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <style>
+    .line, .light, .accent, .red { fill: none; stroke: #303941; stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; }
+    .light { fill: #fff; }
+    .accent { stroke: #b30032; }
+    .red { fill: #b30032; stroke: none; }
+  </style>
+  <rect width="800" height="400" fill="#e4eaf0"/>
+
+  <path d="M37 300h726" fill="none" stroke="#b3bfca" stroke-width="2"/>
+  <path d="M232.56 187H303.44m-7-7 7 7-7 7" fill="none" stroke="#718291" stroke-width="2.5"/>
+  <path d="M496.56 187H567.44m-7-7 7 7-7 7" fill="none" stroke="#718291" stroke-width="2.5"/>
+  <g class="line" transform="translate(49.38000000000001 116.16) scale(1.42)"><path class="light" d="M12 21h98v55H48L30 92V76H12z"/><path d="m27 39 10 8-10 8"/><path class="accent" d="M48 55h40"/></g>
+  <g class="line" transform="translate(313.38 116.16) scale(1.42)"><rect class="light" x="25" y="17" width="72" height="72" rx="4"/><path d="M40 7v10M61 7v10M82 7v10M40 89v10m21-10v10m21-10v10M15 31h10m-10 22h10m-10 22h10m72-44h10M97 53h10M97 75h10"/><path class="accent" d="M46 39h30v28H46z"/></g>
+  <g class="line" transform="translate(577.38 116.16) scale(1.42)"><path class="light" d="M25 14h70v82H25z"/><path d="M41 34h38M41 50h38M41 66h27"/><path class="accent" d="m66 81 8 7 28-29"/></g>
+</svg>

@@ -8,6 +8,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/tlu-logo.svg">
   <link rel="stylesheet" href="assets/styles.css">
   <script src="assets/quiz.js" defer></script>
+  <script src="assets/reader.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#sisu">Liigu põhisisu juurde</a>
@@ -35,25 +36,24 @@
         </ol>
       </nav>
       <section class="topic-hero" aria-labelledby="teema">
-        <div>
+        <div class="topic-title">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 5H5V2m0 3a9 9 0 0 1 15 4M16 19h3v3m0-3A9 9 0 0 1 4 15"/><rect x="9" y="7" width="6" height="10" rx="1"/><path d="M11 14.5h2"/></svg>
           <h1 id="teema">E-jäätmed</h1>
-          <p class="lead">Kasutuselt kõrvaldatud telefon, arvuti või muu elektroonika muutub <a href="index.html#elektroonikajaatmed">e-jäätmeks</a>. Seadme keskkonnamõju algab juba toorme hankimisel ja tootmisel. Hooldus, parandamine ja korduskasutus aitavad seadme kasutusiga pikendada.</p>
-          <aside class="stat" aria-label="Võtmenumber">
-            <strong class="stat-value">62 miljonit tonni</strong>
-            <p>elektroonikajäätmeid tekkis maailmas 2022. aastal.</p>
-            <a href="https://ewastemonitor.info/the-global-e-waste-monitor-2024/">Allikas: ITU ja UNITAR (2024)</a>
-          </aside>
         </div>
-        <figure class="topic-art">
-          <img src="assets/illustrations/e-jaatmed.png" alt="Lahtivõetud nutitelefon ja parandamiseks vajalik kruvikeeraja." width="480" height="480">
-        </figure>
+        <div>
+          <p class="lead">Kasutuselt kõrvaldatud telefon, arvuti või muu elektroonika muutub <a href="index.html#elektroonikajaatmed">e-jäätmeks</a>. Seadme keskkonnamõju algab juba toorme hankimisel ja tootmisel. Hooldus, parandamine ja korduskasutus aitavad seadme kasutusiga pikendada.</p>
+        </div>
+        <aside class="stat" aria-label="Võtmenumber">
+          <strong class="stat-value">62 miljonit tonni</strong>
+          <p>elektroonikajäätmeid tekkis maailmas 2022. aastal.</p>
+          <a href="https://ewastemonitor.info/the-global-e-waste-monitor-2024/">Allikas: ITU ja UNITAR (2024)</a>
+        </aside>
       </section>
       <nav class="on-page" aria-label="Sellel teemalehel">
         <ul class="nav-list" role="list">
+          <li><a href="#skeem">Kuhu kulub?</a></li>
           <li><a href="#uuringud">Uuringud ja arvud</a></li>
           <li><a href="#faktid">Kas teadsid?</a></li>
-          <li><a href="#skeem">Kuhu kulub?</a></li>
           <li><a href="#soovitused">Mida teha?</a></li>
           <li><a href="#proovi">Proovi ise</a></li>
           <li><a href="#kontrolli">Kontrolli end</a></li>
@@ -61,6 +61,40 @@
         </ul>
       </nav>
     </div>
+    <section class="topic-section" id="skeem" aria-labelledby="skeemi-pealkiri">
+      <div class="wrap">
+        <h2 id="skeemi-pealkiri">Kuhu kulub?</h2>
+        <p>Seadme olelusring algab enne ostu ja jätkub pärast kasutamist.</p>
+        <figure class="diagram">
+          <img src="assets/illustrations/e-jaatmed.svg" alt="Elektroonika tootmine, parandamine ja kasutuselt kõrvaldatud seadmete kogumine." width="800" height="400">
+          <div class="diagram-points" role="group" aria-label="Skeemi osad" hidden>
+            <button type="button" class="diagram-point" style="--diagram-x: 17%" aria-label="1. Tootmine" aria-controls="skeemi-osa-1" aria-expanded="false">1</button>
+            <button type="button" class="diagram-point" style="--diagram-x: 50%" aria-label="2. Kasutamine" aria-controls="skeemi-osa-2" aria-expanded="false">2</button>
+            <button type="button" class="diagram-point" style="--diagram-x: 83%" aria-label="3. Kasutuselt kõrvaldamine" aria-controls="skeemi-osa-3" aria-expanded="false">3</button>
+          </div>
+        </figure>
+        <ol class="flow" role="list">
+          <li>
+            <details id="skeemi-osa-1">
+              <summary>Tootmine</summary>
+              <div class="disclosure-body"><p>Toorme kaevandamine, komponentide valmistamine ja seadme kokkupanek vajavad materjale, vett ning energiat.</p></div>
+            </details>
+          </li>
+          <li>
+            <details id="skeemi-osa-2">
+              <summary>Kasutamine</summary>
+              <div class="disclosure-body"><p>Seade vajab elektrit ja hooldust. Parandamine ning kasutajale edasiandmine võivad pikendada kasutusiga.</p></div>
+            </details>
+          </li>
+          <li>
+            <details id="skeemi-osa-3">
+              <summary>Kasutuselt kõrvaldamine</summary>
+              <div class="disclosure-body"><p>Sobimatu käitlus võib saastada keskkonda. Ametlik kogumine aitab ohtlikud osad ohutult käidelda ja väärtuslikud materjalid ringlusse suunata.</p></div>
+            </details>
+          </li>
+        </ol>
+      </div>
+    </section>
     <section class="topic-section" id="uuringud" aria-labelledby="uuringute-pealkiri">
       <div class="wrap">
         <div class="research-heading">
@@ -73,43 +107,51 @@
             <p>ITU ja UNITARi ülevaate järgi tekkis maailmas 2010. aastal umbes 34 miljonit tonni e-jäätmeid. 2022. aastaks oli kogus jõudnud 62 miljoni tonnini ehk keskmiselt 7,8 kilogrammini inimese kohta. Kui raporti prognoos teostub, kasvab aastane kogus 2030. aastaks 82 miljoni tonnini.</p>
             <p>2022. aastal dokumenteeriti ametlik kogumine ja ringlussevõtt 13,8 miljoni tonni kohta ehk 22,3% kogumassist. Ülejäänud 77,7% puhul ametlik ülevaade sellist kogumist ja ringlussevõttu ei kinnita. Osa sellest massist võis liikuda teiste jäätmevoogude kaudu või saada käideldud ametlikust statistikast väljaspool.</p>
           </div>
-          <div class="chart-stack" id="vordlus">
-            <figure class="data-figure">
-              <figcaption>E-jäätmete teke maailmas</figcaption>
-              <p class="data-context">Ühe aasta hinnanguline kogumass miljonites tonnides.</p>
-              <ul class="data-bars" role="list">
-                <li>
-                  <div class="data-label"><span>2010 · hinnang</span><strong>34 mln t</strong></div>
-                  <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 37.778%"></span></div>
-                </li>
-                <li>
-                  <div class="data-label"><span>2022 · hinnang</span><strong>62 mln t</strong></div>
-                  <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 68.889%"></span></div>
-                </li>
-                <li>
-                  <div class="data-label"><span>2030 · prognoos</span><strong>82 mln t</strong></div>
-                  <div class="data-track" aria-hidden="true"><span class="data-bar estimate" style="--share: 91.111%"></span></div>
-                </li>
-              </ul>
-              <div class="data-scale" aria-hidden="true"><span>0</span><span>90 mln t</span></div>
-              <p class="data-source"><a href="https://www.itu.int/en/ITU-D/Environment/Documents/Publications/2025/d-gen-e_waste.01-2024-pdf-e.pdf#page=30">ITU ja UNITAR (2024), üleilmne statistika</a></p>
-            </figure>
-            <figure class="data-figure">
-              <figcaption>2022. aasta e-jäätmete käitluse kajastus</figcaption>
-              <p class="data-context">Osakaal maailma e-jäätmete massist, %.</p>
-              <ul class="data-bars" role="list">
-                <li>
-                  <div class="data-label"><span>Ametlikult kogutud ja ringlusse võetud</span><strong>22,3%</strong></div>
-                  <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 22.300%"></span></div>
-                </li>
-                <li>
-                  <div class="data-label"><span>Ülejäänud mass</span><strong>77,7%</strong></div>
-                  <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 77.700%"></span></div>
-                </li>
-              </ul>
-              <div class="data-scale" aria-hidden="true"><span>0</span><span>100%</span></div>
-              <p class="data-source"><a href="https://www.itu.int/en/ITU-D/Environment/Documents/Publications/2025/d-gen-e_waste.01-2024-pdf-e.pdf#page=30">ITU ja UNITAR (2024), üleilmne statistika</a></p>
-            </figure>
+          <div class="chart-stack" data-switcher id="vordlus">
+            <div class="switcher-options" role="group" aria-label="Vali andmevaade" hidden>
+              <button type="button" aria-controls="andmevaade-1" aria-pressed="false">Jäätmete teke</button>
+              <button type="button" aria-controls="andmevaade-2" aria-pressed="false">Kogumine ja ringlussevõtt</button>
+            </div>
+            <div class="switcher-panel" id="andmevaade-1">
+              <figure class="data-figure">
+                <figcaption>E-jäätmete teke maailmas</figcaption>
+                <p class="data-context">Ühe aasta hinnanguline kogumass miljonites tonnides.</p>
+                <ul class="data-bars" role="list">
+                  <li>
+                    <div class="data-label"><span>2010 · hinnang</span><strong>34 mln t</strong></div>
+                    <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 37.778%"></span></div>
+                  </li>
+                  <li>
+                    <div class="data-label"><span>2022 · hinnang</span><strong>62 mln t</strong></div>
+                    <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 68.889%"></span></div>
+                  </li>
+                  <li>
+                    <div class="data-label"><span>2030 · prognoos</span><strong>82 mln t</strong></div>
+                    <div class="data-track" aria-hidden="true"><span class="data-bar estimate" style="--share: 91.111%"></span></div>
+                  </li>
+                </ul>
+                <div class="data-scale" aria-hidden="true"><span>0</span><span>90 mln t</span></div>
+                <p class="data-source"><a href="https://www.itu.int/en/ITU-D/Environment/Documents/Publications/2025/d-gen-e_waste.01-2024-pdf-e.pdf#page=30">ITU ja UNITAR (2024), üleilmne statistika</a></p>
+              </figure>
+            </div>
+            <div class="switcher-panel" id="andmevaade-2">
+              <figure class="data-figure">
+                <figcaption>2022. aasta e-jäätmete käitluse kajastus</figcaption>
+                <p class="data-context">Osakaal maailma e-jäätmete massist, %.</p>
+                <ul class="data-bars" role="list">
+                  <li>
+                    <div class="data-label"><span>Ametlikult kogutud ja ringlusse võetud</span><strong>22,3%</strong></div>
+                    <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 22.300%"></span></div>
+                  </li>
+                  <li>
+                    <div class="data-label"><span>Ülejäänud mass</span><strong>77,7%</strong></div>
+                    <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 77.700%"></span></div>
+                  </li>
+                </ul>
+                <div class="data-scale" aria-hidden="true"><span>0</span><span>100%</span></div>
+                <p class="data-source"><a href="https://www.itu.int/en/ITU-D/Environment/Documents/Publications/2025/d-gen-e_waste.01-2024-pdf-e.pdf#page=30">ITU ja UNITAR (2024), üleilmne statistika</a></p>
+              </figure>
+            </div>
           </div>
           <div class="article-copy">
             <h3>Mis juhtuks, kui seade kestaks kauem?</h3>
@@ -151,72 +193,113 @@
         </ul>
       </div>
     </section>
-    <section class="topic-section" id="skeem" aria-labelledby="skeemi-pealkiri">
-      <div class="wrap">
-        <h2 id="skeemi-pealkiri">Kuhu kulub?</h2>
-        <p>Seadme olelusring algab enne ostu ja jätkub pärast kasutamist.</p>
-        <ol class="flow" role="list">
-          <li>
-            <details>
-              <summary>Tootmine</summary>
-              <div class="disclosure-body"><p>Toorme kaevandamine, komponentide valmistamine ja seadme kokkupanek vajavad materjale, vett ning energiat.</p></div>
-            </details>
-          </li>
-          <li>
-            <details>
-              <summary>Kasutamine</summary>
-              <div class="disclosure-body"><p>Seade vajab elektrit ja hooldust. Parandamine ning kasutajale edasiandmine võivad pikendada kasutusiga.</p></div>
-            </details>
-          </li>
-          <li>
-            <details>
-              <summary>Kasutuselt kõrvaldamine</summary>
-              <div class="disclosure-body"><p>Sobimatu käitlus võib saastada keskkonda. Ametlik kogumine aitab ohtlikud osad ohutult käidelda ja väärtuslikud materjalid ringlusse suunata.</p></div>
-            </details>
-          </li>
-        </ol>
-      </div>
-    </section>
     <section class="topic-section soft" id="soovitused" aria-labelledby="soovituste-pealkiri">
       <div class="wrap">
         <h2 id="soovituste-pealkiri">Mida teha?</h2>
-        <div class="accordion">
-            <details>
-              <summary>Hoolda ja paranda</summary>
-              <div class="disclosure-body"><p>Kontrolli, kas rikke saab lahendada aku, ekraani või muu osa vahetusega. Uut seadet valides uuri kasutatud ja taastatud variante.</p></div>
-            </details>
-            <details>
-              <summary>Anna töökorras seade edasi</summary>
-              <div class="disclosure-body"><p>Müü või anna kasutatav seade edasi. Varunda vajalik info ja eemalda oma kontod ning isikuandmed enne üleandmist. Ülikooli seadme puhul järgi asutuse korda.</p></div>
-            </details>
-            <details>
-              <summary>Vii kasutuskõlbmatu seade kogumisse</summary>
-              <div class="disclosure-body"><p>Kasuta ametlikku elektroonikajäätmete kogumispunkti või tootja või müüja tagasivõtuvõimalust.</p></div>
-            </details>
+        <div data-switcher>
+          <div class="switcher-options" role="group" aria-label="Soovitused sihtrühma järgi" hidden>
+            <button type="button" aria-controls="soovituste-vaade-1" aria-pressed="false">Sina kasutajana</button>
+            <button type="button" aria-controls="soovituste-vaade-2" aria-pressed="false">Ülikool</button>
+          </div>
+          <div class="switcher-panel" id="soovituste-vaade-1">
+            <h3>Sina kasutajana</h3>
+            <div class="accordion">
+                <details>
+                  <summary>Hoolda ja paranda</summary>
+                  <div class="disclosure-body"><p>Kontrolli, kas rikke saab lahendada aku, ekraani või muu osa vahetusega. Uut seadet valides uuri kasutatud ja taastatud variante.</p></div>
+                </details>
+                <details>
+                  <summary>Anna töökorras seade edasi</summary>
+                  <div class="disclosure-body"><p>Müü või anna kasutatav seade edasi. Varunda vajalik info ja eemalda oma kontod ning isikuandmed enne üleandmist. Ülikooli seadme puhul järgi asutuse korda.</p></div>
+                </details>
+                <details>
+                  <summary>Vii kasutuskõlbmatu seade kogumisse</summary>
+                  <div class="disclosure-body"><p>Kasuta ametlikku elektroonikajäätmete kogumispunkti või tootja või müüja tagasivõtuvõimalust.</p></div>
+                </details>
+            </div>
+          </div>
+          <div class="switcher-panel" id="soovituste-vaade-2">
+            <h3>Ülikool</h3>
+            <div class="accordion">
+              <details>
+                <summary>Loo töökorras seadmetele järgmine kasutus</summary>
+                <p class="disclosure-body">Kogu töölt tagasi saadud seadmete seisukorra ja tarkvaratoe andmed. Kui seade on parandatav või sobib kergema töö jaoks, suuna see hooldusse, laenutusse või teisele kasutajale.</p>
+              </details>
+              <details>
+                <summary>Lepi remondis ja tagasivõtus kokku juba ostes</summary>
+                <p class="disclosure-body">Võrdle varuosade kättesaadavust, tarneaega ning seadme ja aku parandamise hinda. Tee koos tootja või jäätmekäitlejaga selgeks, kuidas kasutuskõlbmatud seadmed ametlikku kogumisse jõuavad.</p>
+              </details>
+            </div>
+          </div>
         </div>
       </div>
     </section>
-    <section class="topic-section" aria-labelledby="proovi">
+    <section class="topic-section" id="proovi" aria-labelledby="proovi-pealkiri">
       <div class="wrap">
-        <h2 id="proovi">Proovi ise</h2>
-        <p>Vajad õppimiseks sülearvutit. Eelarve on piiratud ja sul pole suure jõudluse vajadust. Ava valik, mida kaaluksid.</p>
-        <div class="accordion scenario">
-            <details>
-              <summary>Ostan kontrollitud taastatud arvuti</summary>
-              <div class="disclosure-body"><p>See on selles olukorras hea valik. Kasutuskõlblik arvuti saab uue kasutaja. Kontrollitud seisukord ja garantii aitavad vältida varajast väljavahetamist.</p></div>
-            </details>
-            <details>
-              <summary>Ostan kõige odavama uue arvuti</summary>
-              <div class="disclosure-body"><p>Võrdle ka taastatud seadmeid. Kui odav seade jääb kiiresti aeglaseks või varuosi on raske leida, võid peagi uuesti arvutit vajada.</p></div>
-            </details>
-            <details>
-              <summary>Valin kõige võimsama uue arvuti</summary>
-              <div class="disclosure-body"><p>Kui õppetöö sellist võimsust ei vaja, tasub valida sinu vajadustele vastav seade. Ka uue arvuti valmistamine kulutab materjale ja energiat.</p></div>
-            </details>
-            <details>
-              <summary>Ostan odava kasutatud arvuti seisukorda kontrollimata</summary>
-              <div class="disclosure-body"><p>Kasutatud seade võib sobida. Enne ostu kontrolli aku seisukorda, tarkvaratuge ja seda, kas arvuti töötab sinu õppeks vajalike rakendustega.</p></div>
-            </details>
+        <h2 id="proovi-pealkiri">Proovi ise. Paranda, anna edasi või vii kogumisse</h2>
+        <p>Otsusta, mida teha eri seisukorras seadmetega. Hinnad ja olukorrad on näited.</p>
+        <div data-scenario>
+          <div class="scenario-step">
+            <h3 tabindex="-1">Telefonil on ekraan katki</h3>
+            <p>Telefon töötab ja saab turvauuendusi. Ekraani remont maksab 100 eurot ning uus telefon 400 eurot.</p>
+            <div class="accordion">
+              <details name="valik-1">
+                <summary>Lasen ekraani parandada</summary>
+                <p class="disclosure-body">Kui muud osad on korras ja tarkvaratugi jätkub, võib remont pikendada seadme kasutusiga. Selles näites on see 300 eurot odavam kui uue telefoni ostmine.</p>
+              </details>
+              <details name="valik-1">
+                <summary>Ostan kohe uue telefoni</summary>
+                <p class="disclosure-body">Uue mudeli vajadus sõltub sellest, kas olemasolev telefon saab pärast remonti vajaliku tööga hakkama. Selles olukorras tasub esmalt hinnata remondi võimalust.</p>
+              </details>
+            </div>
+          </div>
+          <div class="scenario-step">
+            <h3 tabindex="-1">Sahtlis seisab töökorras tahvelarvuti</h3>
+            <p>Seade on kasutatav, kuid sinu igapäevatöös pole seda enam vaja.</p>
+            <div class="accordion">
+              <details name="valik-2">
+                <summary>Annan seadme edasi või müün selle</summary>
+                <p class="disclosure-body">Töökorras tahvelarvuti saab uue kasutaja. Enne üleandmist varunda vajalik teave ning eemalda oma kontod ja andmed.</p>
+              </details>
+              <details name="valik-2">
+                <summary>Viin seadme kohe jäätmete kogumisse</summary>
+                <p class="disclosure-body">Ametlik kogumine on vajalik kasutuskõlbmatu seadme puhul. Töökorras seadme puhul tasub esmalt proovida korduskasutust.</p>
+              </details>
+            </div>
+          </div>
+          <div class="scenario-step">
+            <h3 tabindex="-1">Sülearvuti aku kestab 30 minutit</h3>
+            <p>Ülejäänud seade töötab ning tootja pakub sobivat varuosa.</p>
+            <div class="accordion">
+              <details name="valik-3">
+                <summary>Uurin aku vahetamise hinda ja tarkvaratoe kestust</summary>
+                <p class="disclosure-body">Aku vahetamine võib taastada seadme vajaliku tööaja. Võrdle remondi hinda ja seadme edasist kasutusvõimalust.</p>
+              </details>
+              <details name="valik-3">
+                <summary>Saadan sülearvuti varuosi uurimata ringlusse</summary>
+                <p class="disclosure-body">Ühe kulunud osa tõttu võib kasutuskõlblik arvuti minna liiga vara jäätmekäitlusse. Kontrolli enne hoolduse ja remondi võimalust.</p>
+              </details>
+            </div>
+          </div>
+          <div class="scenario-step">
+            <h3 tabindex="-1">Kõrvaklapid on kasutuskõlbmatud</h3>
+            <p>Korpus on lõhki, juhtmed purunenud ja parandamist ei saa teha.</p>
+            <div class="accordion">
+              <details name="valik-4">
+                <summary>Viin kõrvaklapid elektroonikajäätmete kogumispunkti</summary>
+                <p class="disclosure-body">Ametlikus käitluses saab materjalid võimaluse korral ringlusse võtta ja ohtlikud osad muust jäätmevoost eraldada.</p>
+              </details>
+              <details name="valik-4">
+                <summary>Panen seadme pakendikonteinerisse</summary>
+                <p class="disclosure-body">Elektroonikaseadmed kuuluvad liigiti kogumisse. Uuri lähimat elektroonika kogumispunkti või müüja tagasivõttu.</p>
+              </details>
+            </div>
+          </div>
+          <div class="scenario-controls" hidden>
+            <p role="status"></p>
+            <button type="button" class="button secondary" data-previous>Eelmine olukord</button>
+            <button type="button" class="button" data-next>Järgmine olukord</button>
+          </div>
         </div>
       </div>
     </section>

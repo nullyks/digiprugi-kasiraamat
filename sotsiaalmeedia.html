@@ -8,6 +8,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/tlu-logo.svg">
   <link rel="stylesheet" href="assets/styles.css">
   <script src="assets/quiz.js" defer></script>
+  <script src="assets/reader.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#sisu">Liigu põhisisu juurde</a>
@@ -35,25 +36,24 @@
         </ol>
       </nav>
       <section class="topic-hero" aria-labelledby="teema">
-        <div>
+        <div class="topic-title">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 4h18v13H9l-4 4v-4H3zM7 9h10M7 13h7"/></svg>
           <h1 id="teema">Sotsiaalmeedia</h1>
-          <p class="lead">Uudisvoos vahelduvad tekst, fotod ja videod. Energiat kulub sisu üleslaadimiseks, säilitamiseks ja vaatamiseks. Andmemahtu mõjutavad nii jagatav vorm kui ka see, kui kaua voogu sirvida.</p>
-          <aside class="stat" aria-label="Võtmenumber">
-            <strong class="stat-value">1 video ≈ 8 fotot</strong>
-            <p>Ühe lühivideo postitamise energiakulu vastas Instagrami katses ligikaudu kaheksa foto postitamise kulule.</p>
-            <a href="https://www.iadisportal.org/ijwi/papers/2024220107.pdf">Allikas: Jimenez jt (2024)</a>
-          </aside>
         </div>
-        <figure class="topic-art">
-          <img src="assets/illustrations/sotsiaalmeedia.png" alt="Nutitelefon, mille ekraanil on fotodega uudisvoog." width="480" height="480">
-        </figure>
+        <div>
+          <p class="lead">Uudisvoos vahelduvad tekst, fotod ja videod. Energiat kulub sisu üleslaadimiseks, säilitamiseks ja vaatamiseks. Andmemahtu mõjutavad nii jagatav vorm kui ka see, kui kaua voogu sirvida.</p>
+        </div>
+        <aside class="stat" aria-label="Võtmenumber">
+          <strong class="stat-value">1 video ≈ 8 fotot</strong>
+          <p>Ühe lühivideo postitamise energiakulu vastas Instagrami katses ligikaudu kaheksa foto postitamise kulule.</p>
+          <a href="https://www.iadisportal.org/ijwi/papers/2024220107.pdf">Allikas: Jimenez jt (2024)</a>
+        </aside>
       </section>
       <nav class="on-page" aria-label="Sellel teemalehel">
         <ul class="nav-list" role="list">
+          <li><a href="#skeem">Kuhu kulub?</a></li>
           <li><a href="#uuringud">Uuringud ja arvud</a></li>
           <li><a href="#faktid">Kas teadsid?</a></li>
-          <li><a href="#skeem">Kuhu kulub?</a></li>
           <li><a href="#soovitused">Mida teha?</a></li>
 
           <li><a href="#kontrolli">Kontrolli end</a></li>
@@ -61,6 +61,40 @@
         </ul>
       </nav>
     </div>
+    <section class="topic-section" id="skeem" aria-labelledby="skeemi-pealkiri">
+      <div class="wrap">
+        <h2 id="skeemi-pealkiri">Kuhu kulub?</h2>
+        <p>Jälgi, kuhu üks postitus pärast avaldamist liigub.</p>
+        <figure class="diagram">
+          <img src="assets/illustrations/sotsiaalmeedia.svg" alt="Pildi loomine, platvormi server ja vaatamine telefonist." width="800" height="400">
+          <div class="diagram-points" role="group" aria-label="Skeemi osad" hidden>
+            <button type="button" class="diagram-point" style="--diagram-x: 17%" aria-label="1. Loomine" aria-controls="skeemi-osa-1" aria-expanded="false">1</button>
+            <button type="button" class="diagram-point" style="--diagram-x: 50%" aria-label="2. Platvorm" aria-controls="skeemi-osa-2" aria-expanded="false">2</button>
+            <button type="button" class="diagram-point" style="--diagram-x: 83%" aria-label="3. Vaatamine" aria-controls="skeemi-osa-3" aria-expanded="false">3</button>
+          </div>
+        </figure>
+        <ol class="flow" role="list">
+          <li>
+            <details id="skeemi-osa-1">
+              <summary>Loomine</summary>
+              <div class="disclosure-body"><p>Seade salvestab ja töötleb teksti, fotosid või videot. Video puhul võivad lisanduda heliriba, filtrid ja montaaž.</p></div>
+            </details>
+          </li>
+          <li>
+            <details id="skeemi-osa-2">
+              <summary>Platvorm</summary>
+              <div class="disclosure-body"><p>Teenuse taristu salvestab sisu, võib luua sellest mitu versiooni ning teeb selle vaatajatele kättesaadavaks.</p></div>
+            </details>
+          </li>
+          <li>
+            <details id="skeemi-osa-3">
+              <summary>Vaatamine</summary>
+              <div class="disclosure-body"><p>Vaataja seade laadib sisu ja kuvab seda. Automaatesitus võib käivitada video juba voogu sirvides.</p></div>
+            </details>
+          </li>
+        </ol>
+      </div>
+    </section>
     <section class="topic-section" id="uuringud" aria-labelledby="uuringute-pealkiri">
       <div class="wrap">
         <div class="research-heading">
@@ -135,48 +169,44 @@
         </ul>
       </div>
     </section>
-    <section class="topic-section" id="skeem" aria-labelledby="skeemi-pealkiri">
-      <div class="wrap">
-        <h2 id="skeemi-pealkiri">Kuhu kulub?</h2>
-        <p>Jälgi, kuhu üks postitus pärast avaldamist liigub.</p>
-        <ol class="flow" role="list">
-          <li>
-            <details>
-              <summary>Loomine</summary>
-              <div class="disclosure-body"><p>Seade salvestab ja töötleb teksti, fotosid või videot. Video puhul võivad lisanduda heliriba, filtrid ja montaaž.</p></div>
-            </details>
-          </li>
-          <li>
-            <details>
-              <summary>Platvorm</summary>
-              <div class="disclosure-body"><p>Teenuse taristu salvestab sisu, võib luua sellest mitu versiooni ning teeb selle vaatajatele kättesaadavaks.</p></div>
-            </details>
-          </li>
-          <li>
-            <details>
-              <summary>Vaatamine</summary>
-              <div class="disclosure-body"><p>Vaataja seade laadib sisu ja kuvab seda. Automaatesitus võib käivitada video juba voogu sirvides.</p></div>
-            </details>
-          </li>
-        </ol>
-      </div>
-    </section>
     <section class="topic-section soft" id="soovitused" aria-labelledby="soovituste-pealkiri">
       <div class="wrap">
         <h2 id="soovituste-pealkiri">Mida teha?</h2>
-        <div class="accordion">
-            <details>
-              <summary>Vali sõnumile sobiv vorm</summary>
-              <div class="disclosure-body"><p>Teate puhul võib piisata tekstist või ühest fotost. Video on põhjendatud, kui liikumine või heli aitab sõnumist aru saada.</p></div>
-            </details>
-            <details>
-              <summary>Vähenda automaatset andmeliiklust</summary>
-              <div class="disclosure-body"><p>Lülita videote automaatesitus välja, kui platvorm seda võimaldab. Ava need videod, mida soovid vaadata.</p></div>
-            </details>
-            <details>
-              <summary>Vaata jagatud sisu üle</summary>
-              <div class="disclosure-body"><p>Eemalda aegunud duplikaadid ja failid, mille säilitamiseks puudub vajadus. Ühiskonto puhul leppige korrastamises enne kokku.</p></div>
-            </details>
+        <div data-switcher>
+          <div class="switcher-options" role="group" aria-label="Soovitused sihtrühma järgi" hidden>
+            <button type="button" aria-controls="soovituste-vaade-1" aria-pressed="false">Sina kasutajana</button>
+            <button type="button" aria-controls="soovituste-vaade-2" aria-pressed="false">Ülikool</button>
+          </div>
+          <div class="switcher-panel" id="soovituste-vaade-1">
+            <h3>Sina kasutajana</h3>
+            <div class="accordion">
+                <details>
+                  <summary>Vali sõnumile sobiv vorm</summary>
+                  <div class="disclosure-body"><p>Teate puhul võib piisata tekstist või ühest fotost. Video on põhjendatud, kui liikumine või heli aitab sõnumist aru saada.</p></div>
+                </details>
+                <details>
+                  <summary>Vähenda automaatset andmeliiklust</summary>
+                  <div class="disclosure-body"><p>Lülita videote automaatesitus välja, kui platvorm seda võimaldab. Ava need videod, mida soovid vaadata.</p></div>
+                </details>
+                <details>
+                  <summary>Vaata jagatud sisu üle</summary>
+                  <div class="disclosure-body"><p>Eemalda aegunud duplikaadid ja failid, mille säilitamiseks puudub vajadus. Ühiskonto puhul leppige korrastamises enne kokku.</p></div>
+                </details>
+            </div>
+          </div>
+          <div class="switcher-panel" id="soovituste-vaade-2">
+            <h3>Ülikool</h3>
+            <div class="accordion">
+              <details>
+                <summary>Planeeri kanalid ja säilitamisaeg</summary>
+                <p class="disclosure-body">Vali igale teatele peamine avaldamiskoht ja suuna teistest kanalitest sinna. Pane tähtajalistele kampaaniatele kirja, millal pilte ja faile üle vaadatakse.</p>
+              </details>
+              <details>
+                <summary>Lähtuge postituse eesmärgist</summary>
+                <p class="disclosure-body">Avalda ruumi- ja kellaajamuudatus loetava tekstina. Kui video aitab tegevust näidata, lisa vajalik kirjeldus või subtiitrid ja väldi sama video tarbetuid versioone.</p>
+              </details>
+            </div>
+          </div>
         </div>
       </div>
     </section>

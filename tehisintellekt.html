@@ -8,6 +8,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/tlu-logo.svg">
   <link rel="stylesheet" href="assets/styles.css">
   <script src="assets/quiz.js" defer></script>
+  <script src="assets/reader.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#sisu">Liigu põhisisu juurde</a>
@@ -35,32 +36,66 @@
         </ol>
       </nav>
       <section class="topic-hero" aria-labelledby="teema">
-        <div>
+        <div class="topic-title">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6" y="6" width="12" height="12" rx="1"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4m-12-5h4v4h-4z"/></svg>
           <h1 id="teema">Tehisintellekt</h1>
-          <p class="lead">Tehisaru vajab arvutusvõimsust nii mudeli treenimiseks kui ka igale päringule vastamiseks. Energiakulu sõltub mudelist, riistvarast, väljundist ja arvutuse mahust.</p>
-          <aside class="stat" aria-label="Võtmenumber">
-            <strong class="stat-value">13 korda</strong>
-            <p>suurem oli mediaanne energiakulu ühe uuringu stsenaariumis, kus mudel tegi vastamiseks ligikaudu 15 korda pikema arvutuse.</p>
-            <a href="https://doi.org/10.1016/j.joule.2026.102430">Allikas: Oviedo jt (2026)</a>
-          </aside>
         </div>
-        <figure class="topic-art">
-          <img src="assets/illustrations/tehisintellekt.png" alt="Protsessor trükkplaadil." width="480" height="480">
-        </figure>
+        <div>
+          <p class="lead">Tehisaru vajab arvutusvõimsust nii mudeli treenimiseks kui ka igale päringule vastamiseks. Energiakulu sõltub mudelist, riistvarast, väljundist ja arvutuse mahust.</p>
+        </div>
+        <aside class="stat" aria-label="Võtmenumber">
+          <strong class="stat-value">13 korda</strong>
+          <p>suurem oli mediaanne energiakulu ühe uuringu stsenaariumis, kus mudel tegi vastamiseks ligikaudu 15 korda pikema arvutuse.</p>
+          <a href="https://doi.org/10.1016/j.joule.2026.102430">Allikas: Oviedo jt (2026)</a>
+        </aside>
       </section>
       <nav class="on-page" aria-label="Sellel teemalehel">
         <ul class="nav-list" role="list">
+          <li><a href="#skeem">Kuhu kulub?</a></li>
           <li><a href="#uuringud">Uuringud ja arvud</a></li>
           <li><a href="#faktid">Kas teadsid?</a></li>
-          <li><a href="#skeem">Kuhu kulub?</a></li>
           <li><a href="#soovitused">Mida teha?</a></li>
 
+          <li><a href="#proovi">Proovi ise</a></li>
           <li><a href="#kontrolli">Kontrolli end</a></li>
           <li><a href="#allikad">Allikad</a></li>
         </ul>
       </nav>
     </div>
+    <section class="topic-section" id="skeem" aria-labelledby="skeemi-pealkiri">
+      <div class="wrap">
+        <h2 id="skeemi-pealkiri">Kuhu kulub?</h2>
+        <p>Vaata, kuidas päringust saab vastus ja kus tekib energiakulu.</p>
+        <figure class="diagram">
+          <img src="assets/illustrations/tehisintellekt.svg" alt="Päringu saatmine, kiibil tehtav arvutus ja tulemuse kuvamine." width="800" height="400">
+          <div class="diagram-points" role="group" aria-label="Skeemi osad" hidden>
+            <button type="button" class="diagram-point" style="--diagram-x: 17%" aria-label="1. Päring" aria-controls="skeemi-osa-1" aria-expanded="false">1</button>
+            <button type="button" class="diagram-point" style="--diagram-x: 50%" aria-label="2. Arvutus" aria-controls="skeemi-osa-2" aria-expanded="false">2</button>
+            <button type="button" class="diagram-point" style="--diagram-x: 83%" aria-label="3. Vastus" aria-controls="skeemi-osa-3" aria-expanded="false">3</button>
+          </div>
+        </figure>
+        <ol class="flow" role="list">
+          <li>
+            <details id="skeemi-osa-1">
+              <summary>Päring</summary>
+              <div class="disclosure-body"><p>Kasutaja saadab mudelile juhise ning vajaduse korral teksti, pildi või muu faili. Ülesande selge kirjeldus võib vähendada korduskatseid.</p></div>
+            </details>
+          </li>
+          <li>
+            <details id="skeemi-osa-2">
+              <summary>Arvutus</summary>
+              <div class="disclosure-body"><p>Andmekeskuse kiibid koostavad vastuse. Mudeli suurus, arvutuse pikkus ja riistvara mõjutavad töömahtu.</p></div>
+            </details>
+          </li>
+          <li>
+            <details id="skeemi-osa-3">
+              <summary>Vastus</summary>
+              <div class="disclosure-body"><p>Teenus saadab tulemuse kasutajale. Mahukam väljund võib vajada rohkem edastamist ja salvestusruumi.</p></div>
+            </details>
+          </li>
+        </ol>
+      </div>
+    </section>
     <section class="topic-section" id="uuringud" aria-labelledby="uuringute-pealkiri">
       <div class="wrap">
         <div class="research-heading">
@@ -73,23 +108,55 @@
             <p>Oviedo ja kaasautorid modelleerisid suurte, enam kui 200 miljardi parameetriga mudelite käitamist H100-kiirenditega serverites. Tavapärase päringu hinnanguline mediaan oli 0,31 Wh. Kui arvutus oli stsenaariumis 15 korda pikem, tõusis mediaan 3,91 Wh-ni ehk peaaegu 13-kordseks.</p>
             <p>Tavalise päringu hinnangute keskmine pool jäi vahemikku 0,16–0,60 Wh ja pikema arvutuse puhul 2,15–7,05 Wh. Need vahemikud ulatuvad 25. protsentiilist 75. protsentiilini. Hinnangud kirjeldavad mudeli kasutusaegset elektrikulu uuringu eeldustel. Mudeli treenimine ja riistvara tootmine on eraldi arvestuse osad.</p>
           </div>
-          <div class="chart-stack">
-            <figure class="data-figure">
-              <figcaption>Tehisaru energiakulu ühe päringu kohta</figcaption>
-              <p class="data-context">H100-kiirenditega serverites kasutatud suurte mudelite stsenaariumide mediaan. Vatt-tundides (Wh).</p>
-              <ul class="data-bars" role="list">
-                <li>
-                  <div class="data-label"><span>Tavapärane päring</span><strong>0,31 Wh</strong></div>
-                  <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 7.750%"></span></div>
-                </li>
-                <li>
-                  <div class="data-label"><span>Pikem arvutus</span><strong>3,91 Wh</strong></div>
-                  <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 97.750%"></span></div>
-                </li>
-              </ul>
-              <div class="data-scale" aria-hidden="true"><span>0</span><span>4 Wh</span></div>
-              <p class="data-source"><a href="https://arxiv.org/abs/2509.20241">Oviedo jt (2026), uuringu kokkuvõte</a></p>
-            </figure>
+          <div class="chart-stack" data-switcher>
+            <div class="switcher-options" role="group" aria-label="Vali andmevaade" hidden>
+              <button type="button" aria-controls="andmevaade-1" aria-pressed="false">Päringu pikkus</button>
+              <button type="button" aria-controls="andmevaade-2" aria-pressed="false">Tekstiülesande liik</button>
+            </div>
+            <div class="switcher-panel" id="andmevaade-1">
+              <figure class="data-figure">
+                <figcaption>Tehisaru energiakulu ühe päringu kohta</figcaption>
+                <p class="data-context">H100-kiirenditega serverites kasutatud suurte mudelite stsenaariumide mediaan. Vatt-tundides (Wh).</p>
+                <ul class="data-bars" role="list">
+                  <li>
+                    <div class="data-label"><span>Tavapärane päring</span><strong>0,31 Wh</strong></div>
+                    <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 7.750%"></span></div>
+                  </li>
+                  <li>
+                    <div class="data-label"><span>Pikem arvutus</span><strong>3,91 Wh</strong></div>
+                    <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 97.750%"></span></div>
+                  </li>
+                </ul>
+                <div class="data-scale" aria-hidden="true"><span>0</span><span>4 Wh</span></div>
+                <p class="data-source"><a href="https://arxiv.org/abs/2509.20241">Oviedo jt (2026), uuringu kokkuvõte</a></p>
+              </figure>
+            </div>
+            <div class="switcher-panel" id="andmevaade-2">
+              <figure class="data-figure">
+                <figcaption>Nelja tekstiülesande energiakulu</figcaption>
+                <p class="data-context">Keskmine elektrikulu 1000 töötluse kohta uuritud mudelitel. Vatt-tundides (Wh).</p>
+                <ul class="data-bars" role="list">
+                  <li>
+                    <div class="data-label"><span>Teksti liigitamine</span><strong>2 Wh</strong></div>
+                    <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 4.000%"></span></div>
+                  </li>
+                  <li>
+                    <div class="data-label"><span>Vastuse leidmine tekstist</span><strong>3 Wh</strong></div>
+                    <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 6.000%"></span></div>
+                  </li>
+                  <li>
+                    <div class="data-label"><span>Teksti genereerimine</span><strong>47 Wh</strong></div>
+                    <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 94.000%"></span></div>
+                  </li>
+                  <li>
+                    <div class="data-label"><span>Kokkuvõtte tegemine</span><strong>49 Wh</strong></div>
+                    <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 98.000%"></span></div>
+                  </li>
+                </ul>
+                <div class="data-scale" aria-hidden="true"><span>0</span><span>50 Wh</span></div>
+                <p class="data-source"><a href="https://arxiv.org/html/2311.16863v3#S4.T2">Luccioni jt (2024), tabel 2</a></p>
+              </figure>
+            </div>
           </div>
           <div class="article-copy">
             <h3>Miks võrrelda sama ülesannet?</h3>
@@ -131,48 +198,85 @@
         </ul>
       </div>
     </section>
-    <section class="topic-section" id="skeem" aria-labelledby="skeemi-pealkiri">
-      <div class="wrap">
-        <h2 id="skeemi-pealkiri">Kuhu kulub?</h2>
-        <p>Vaata, kuidas päringust saab vastus ja kus tekib energiakulu.</p>
-        <ol class="flow" role="list">
-          <li>
-            <details>
-              <summary>Päring</summary>
-              <div class="disclosure-body"><p>Kasutaja saadab mudelile juhise ning vajaduse korral teksti, pildi või muu faili. Ülesande selge kirjeldus võib vähendada korduskatseid.</p></div>
-            </details>
-          </li>
-          <li>
-            <details>
-              <summary>Arvutus</summary>
-              <div class="disclosure-body"><p>Andmekeskuse kiibid koostavad vastuse. Mudeli suurus, arvutuse pikkus ja riistvara mõjutavad töömahtu.</p></div>
-            </details>
-          </li>
-          <li>
-            <details>
-              <summary>Vastus</summary>
-              <div class="disclosure-body"><p>Teenus saadab tulemuse kasutajale. Mahukam väljund võib vajada rohkem edastamist ja salvestusruumi.</p></div>
-            </details>
-          </li>
-        </ol>
-      </div>
-    </section>
     <section class="topic-section soft" id="soovitused" aria-labelledby="soovituste-pealkiri">
       <div class="wrap">
         <h2 id="soovituste-pealkiri">Mida teha?</h2>
-        <div class="accordion">
-            <details>
-              <summary>Vali tööle sobiv vahend</summary>
-              <div class="disclosure-body"><p>Kasuta lihtsa ülesande jaoks otsingut, olemasolevat dokumenti või sobivat väiksemat mudelit. Vali põhjalikum arvutus siis, kui ülesanne seda vajab.</p></div>
-            </details>
-            <details>
-              <summary>Sõnasta vajadus ühe korraga</summary>
-              <div class="disclosure-body"><p>Ütle, millist tulemust, vormi ja pikkust vajad. Lisa vajalik kontekst, et vähendada tarbetuid korduspäringuid.</p></div>
-            </details>
-            <details>
-              <summary>Vali lihtsaim piisav väljund</summary>
-              <div class="disclosure-body"><p>Kui infot saab anda lause või tabeliga, kasuta seda. Genereeri pilte või videot siis, kui visuaal on ülesande jaoks vajalik.</p></div>
-            </details>
+        <div data-switcher>
+          <div class="switcher-options" role="group" aria-label="Soovitused sihtrühma järgi" hidden>
+            <button type="button" aria-controls="soovituste-vaade-1" aria-pressed="false">Sina kasutajana</button>
+            <button type="button" aria-controls="soovituste-vaade-2" aria-pressed="false">Ülikool</button>
+          </div>
+          <div class="switcher-panel" id="soovituste-vaade-1">
+            <h3>Sina kasutajana</h3>
+            <div class="accordion">
+                <details>
+                  <summary>Vali tööle sobiv vahend</summary>
+                  <div class="disclosure-body"><p>Kasuta lihtsa ülesande jaoks otsingut, olemasolevat dokumenti või sobivat väiksemat mudelit. Vali põhjalikum arvutus siis, kui ülesanne seda vajab.</p></div>
+                </details>
+                <details>
+                  <summary>Sõnasta vajadus ühe korraga</summary>
+                  <div class="disclosure-body"><p>Ütle, millist tulemust, vormi ja pikkust vajad. Lisa vajalik kontekst, et vähendada tarbetuid korduspäringuid.</p></div>
+                </details>
+                <details>
+                  <summary>Vali lihtsaim piisav väljund</summary>
+                  <div class="disclosure-body"><p>Kui infot saab anda lause või tabeliga, kasuta seda. Genereeri pilte või videot siis, kui visuaal on ülesande jaoks vajalik.</p></div>
+                </details>
+            </div>
+          </div>
+          <div class="switcher-panel" id="soovituste-vaade-2">
+            <h3>Ülikool</h3>
+            <div class="accordion">
+              <details>
+                <summary>Võrdle mudeleid tegeliku ülesandega</summary>
+                <p class="disclosure-body">Katseta sama valimi põhjal nii ülesandele kohandatud kui ka üldotstarbelist mudelit. Pane kirja ülesande täpsus, vastuse pikkus ning võimaluse korral kulu 1000 päringu kohta.</p>
+              </details>
+              <details>
+                <summary>Määra teenuse mõistlik vaikekäitumine</summary>
+                <p class="disclosure-body">Tee lihtsa ülesande jaoks kättesaadavaks väiksem mudel või olemasolev andmebaas. Luba mahukam arvutus siis, kui selle kvaliteedivõit on ülesande jaoks vajalik.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="topic-section" id="proovi" aria-labelledby="proovi-pealkiri">
+      <div class="wrap">
+        <h2 id="proovi-pealkiri">Proovi ise. Millist tööriista vajad?</h2>
+        <p>Vali igas olukorras sobiv tööriist või väljund ja ava valiku tagasiside.</p>
+        <div data-scenario>
+          <div class="scenario-step">
+            <h3 tabindex="-1">Leiad seminariks ühe arvu</h3>
+            <p>Õppejõud andis sulle allikaks artikli ning palus leida sealt katse valimi suuruse.</p>
+            <div class="accordion">
+              <details name="valik-1">
+                <summary>Otsin artiklist meetodiosa ja viitan sellele</summary>
+                <p class="disclosure-body">Allikas on juba teada. Meetodiosa aitab leida arvu ja kontrollida, milliseid osalejaid uuringusse arvestati.</p>
+              </details>
+              <details name="valik-1">
+                <summary>Palun mudelil vastus oletada</summary>
+                <p class="disclosure-body">Oletus võib jätta mulje täpsest tulemusest, kuigi arv tuleb kontrollida artiklist. Kui dokument on pikk, otsi märksõnu või indekseeri teksti.</p>
+              </details>
+            </div>
+          </div>
+          <div class="scenario-step">
+            <h3 tabindex="-1">Vajad lühikest kokkuvõtet</h3>
+            <p>Sul on märkmed ja vajad neist kolme punkti. Visuaalset tulemust ülesanne ei eelda.</p>
+            <div class="accordion">
+              <details name="valik-2">
+                <summary>Küsin kolme punkti ja annan ainult vajaliku teksti</summary>
+                <p class="disclosure-body">Piiritletud sisend ning selge väljund aitavad vähendada kordusi. Kontrolli, kas kokkuvõte jääb märkmetega kooskõlla.</p>
+              </details>
+              <details name="valik-2">
+                <summary>Koostan mitu pilti ja videot, et valida kokkuvõtte formaat</summary>
+                <p class="disclosure-body">See lisab töötlemist ning ei aita kolme põhipunkti selgemalt esitada. Pildi või video loomine sobib paremini siis, kui ülesanne seda vajab.</p>
+              </details>
+            </div>
+          </div>
+          <div class="scenario-controls" hidden>
+            <p role="status"></p>
+            <button type="button" class="button secondary" data-previous>Eelmine olukord</button>
+            <button type="button" class="button" data-next>Järgmine olukord</button>
+          </div>
         </div>
       </div>
     </section>

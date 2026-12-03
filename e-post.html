@@ -8,6 +8,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/tlu-logo.svg">
   <link rel="stylesheet" href="assets/styles.css">
   <script src="assets/quiz.js" defer></script>
+  <script src="assets/reader.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#sisu">Liigu põhisisu juurde</a>
@@ -35,25 +36,24 @@
         </ol>
       </nav>
       <section class="topic-hero" aria-labelledby="teema">
-        <div>
+        <div class="topic-title">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg>
           <h1 id="teema">E-post</h1>
-          <p class="lead">Kirjakasti kogunevad uudiskirjad, vanad manused ja failiversioonid. Üks kiri on väike, kuid korduvad koopiad täidavad postkasti ja muudavad vajaliku info leidmise raskemaks.</p>
-          <aside class="stat" aria-label="Võtmenumber">
-            <strong class="stat-value">45 osalejat</strong>
-            <p>proovisid kümnepäevases uuringus rakendust, mis aitas ebavajalikke e-kirju märgata ja kustutada.</p>
-            <a href="https://doi.org/10.1145/3744198">Allikas: Siy jt (2025)</a>
-          </aside>
         </div>
-        <figure class="topic-art">
-          <img src="assets/illustrations/e-post.png" alt="Sülearvuti klaviatuur ja ümbrik töölaual." width="480" height="480">
-        </figure>
+        <div>
+          <p class="lead">Kirjakasti kogunevad uudiskirjad, vanad manused ja failiversioonid. Üks kiri on väike, kuid korduvad koopiad täidavad postkasti ja muudavad vajaliku info leidmise raskemaks.</p>
+        </div>
+        <aside class="stat" aria-label="Võtmenumber">
+          <strong class="stat-value">45 osalejat</strong>
+          <p>proovisid kümnepäevases uuringus rakendust, mis aitas ebavajalikke e-kirju märgata ja kustutada.</p>
+          <a href="https://doi.org/10.1145/3744198">Allikas: Siy jt (2025)</a>
+        </aside>
       </section>
       <nav class="on-page" aria-label="Sellel teemalehel">
         <ul class="nav-list" role="list">
+          <li><a href="#skeem">Kuhu kulub?</a></li>
           <li><a href="#uuringud">Uuringud ja arvud</a></li>
           <li><a href="#faktid">Kas teadsid?</a></li>
-          <li><a href="#skeem">Kuhu kulub?</a></li>
           <li><a href="#soovitused">Mida teha?</a></li>
 
           <li><a href="#kontrolli">Kontrolli end</a></li>
@@ -61,6 +61,40 @@
         </ul>
       </nav>
     </div>
+    <section class="topic-section" id="skeem" aria-labelledby="skeemi-pealkiri">
+      <div class="wrap">
+        <h2 id="skeemi-pealkiri">Kuhu kulub?</h2>
+        <p>Vaata, mis juhtub ühe e-kirjaga teel kirjutajalt lugejani.</p>
+        <figure class="diagram">
+          <img src="assets/illustrations/e-post.svg" alt="Ümbrik, sidevõrk ja meiliserver." width="800" height="400">
+          <div class="diagram-points" role="group" aria-label="Skeemi osad" hidden>
+            <button type="button" class="diagram-point" style="--diagram-x: 17%" aria-label="1. Saatja seade" aria-controls="skeemi-osa-1" aria-expanded="false">1</button>
+            <button type="button" class="diagram-point" style="--diagram-x: 50%" aria-label="2. Võrk" aria-controls="skeemi-osa-2" aria-expanded="false">2</button>
+            <button type="button" class="diagram-point" style="--diagram-x: 83%" aria-label="3. Meiliserver" aria-controls="skeemi-osa-3" aria-expanded="false">3</button>
+          </div>
+        </figure>
+        <ol class="flow" role="list">
+          <li>
+            <details id="skeemi-osa-1">
+              <summary>Saatja seade</summary>
+              <div class="disclosure-body"><p>Kiri ja manus koostatakse telefonis või arvutis. Eelista üht töödokumenti ja anna ligipääs vajalikele inimestele.</p></div>
+            </details>
+          </li>
+          <li>
+            <details id="skeemi-osa-2">
+              <summary>Võrk</summary>
+              <div class="disclosure-body"><p>Andmed liiguvad saatja seadmest meiliteenusesse ja sealt adressaadi juurde. Mahukas manus suurendab edastatavate andmete hulka.</p></div>
+            </details>
+          </li>
+          <li>
+            <details id="skeemi-osa-3">
+              <summary>Meiliserver</summary>
+              <div class="disclosure-body"><p>Kirja ja manuse koopiad võivad jääda saatja ning adressaatide postkastidesse ja varukoopiatesse.</p></div>
+            </details>
+          </li>
+        </ol>
+      </div>
+    </section>
     <section class="topic-section" id="uuringud" aria-labelledby="uuringute-pealkiri">
       <div class="wrap">
         <div class="research-heading">
@@ -134,48 +168,44 @@
         </ul>
       </div>
     </section>
-    <section class="topic-section" id="skeem" aria-labelledby="skeemi-pealkiri">
-      <div class="wrap">
-        <h2 id="skeemi-pealkiri">Kuhu kulub?</h2>
-        <p>Vaata, mis juhtub ühe e-kirjaga teel kirjutajalt lugejani.</p>
-        <ol class="flow" role="list">
-          <li>
-            <details>
-              <summary>Saatja seade</summary>
-              <div class="disclosure-body"><p>Kiri ja manus koostatakse telefonis või arvutis. Eelista üht töödokumenti ja anna ligipääs vajalikele inimestele.</p></div>
-            </details>
-          </li>
-          <li>
-            <details>
-              <summary>Võrk</summary>
-              <div class="disclosure-body"><p>Andmed liiguvad saatja seadmest meiliteenusesse ja sealt adressaadi juurde. Mahukas manus suurendab edastatavate andmete hulka.</p></div>
-            </details>
-          </li>
-          <li>
-            <details>
-              <summary>Meiliserver</summary>
-              <div class="disclosure-body"><p>Kirja ja manuse koopiad võivad jääda saatja ning adressaatide postkastidesse ja varukoopiatesse.</p></div>
-            </details>
-          </li>
-        </ol>
-      </div>
-    </section>
     <section class="topic-section soft" id="soovitused" aria-labelledby="soovituste-pealkiri">
       <div class="wrap">
         <h2 id="soovituste-pealkiri">Mida teha?</h2>
-        <div class="accordion">
-            <details>
-              <summary>Vähenda koopiaid</summary>
-              <div class="disclosure-body"><p>Jaga rühmatöö faili lingina ja kontrolli, et adressaatidel oleks vajalik ligipääs. Lisa koopiasse inimesed, kellel on kirja vaja.</p></div>
-            </details>
-            <details>
-              <summary>Vähenda saabuvate kirjade hulka</summary>
-              <div class="disclosure-body"><p>Loobu usaldusväärsetest uudiskirjadest, mida sa enam ei loe. Märgi kahtlased soovimatud kirjad rämpspostiks.</p></div>
-            </details>
-            <details>
-              <summary>Korrasta üks kaust korraga</summary>
-              <div class="disclosure-body"><p>Alusta suure manusega kirjadest või vanadest teavitustest. Töö- ja õppedokumente korrastades järgi nende säilitamise korda.</p></div>
-            </details>
+        <div data-switcher>
+          <div class="switcher-options" role="group" aria-label="Soovitused sihtrühma järgi" hidden>
+            <button type="button" aria-controls="soovituste-vaade-1" aria-pressed="false">Sina kasutajana</button>
+            <button type="button" aria-controls="soovituste-vaade-2" aria-pressed="false">Ülikool</button>
+          </div>
+          <div class="switcher-panel" id="soovituste-vaade-1">
+            <h3>Sina kasutajana</h3>
+            <div class="accordion">
+                <details>
+                  <summary>Vähenda koopiaid</summary>
+                  <div class="disclosure-body"><p>Jaga rühmatöö faili lingina ja kontrolli, et adressaatidel oleks vajalik ligipääs. Lisa koopiasse inimesed, kellel on kirja vaja.</p></div>
+                </details>
+                <details>
+                  <summary>Vähenda saabuvate kirjade hulka</summary>
+                  <div class="disclosure-body"><p>Loobu usaldusväärsetest uudiskirjadest, mida sa enam ei loe. Märgi kahtlased soovimatud kirjad rämpspostiks.</p></div>
+                </details>
+                <details>
+                  <summary>Korrasta üks kaust korraga</summary>
+                  <div class="disclosure-body"><p>Alusta suure manusega kirjadest või vanadest teavitustest. Töö- ja õppedokumente korrastades järgi nende säilitamise korda.</p></div>
+                </details>
+            </div>
+          </div>
+          <div class="switcher-panel" id="soovituste-vaade-2">
+            <h3>Ülikool</h3>
+            <div class="accordion">
+              <details>
+                <summary>Saada teade sellele, keda see puudutab</summary>
+                <p class="disclosure-body">Rühmita teated sihtrühmade kaupa. Kui info on muutuv, viita ühele ajakohasele lehele. Väldi sama dokumendi saatmist mitme masskirja manusena.</p>
+              </details>
+              <details>
+                <summary>Lepi kokku kirjade ja dokumentide säilitamine</summary>
+                <p class="disclosure-body">Määra, millised teated on ajutised ja millised tööks vajalikud dokumendid tuleb hoida asutuse ettenähtud keskkonnas. Nii on postkastis hõlpsam eemaldada ajutisi teavitusi.</p>
+              </details>
+            </div>
+          </div>
         </div>
       </div>
     </section>

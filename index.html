@@ -7,6 +7,7 @@
   <title>Digiprügi käsiraamat TLÜ-le</title>
   <link rel="icon" type="image/svg+xml" href="assets/tlu-logo.svg">
   <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/reader.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#sisu">Liigu põhisisu juurde</a>
@@ -38,7 +39,7 @@
           </div>
         </div>
         <figure class="hero-art">
-          <img src="assets/illustrations/digitaristu.png" alt="Sülearvuti, andmekandja ja trükkplaat tööpinnal." width="880" height="660" fetchpriority="high">
+          <img src="assets/illustrations/digitaristu.svg" alt="Failikausta, sülearvuti, kiipi ja serverit ühendav joonis." width="800" height="400" fetchpriority="high">
         </figure>
       </section>
     </div>
@@ -51,7 +52,7 @@
         <ul class="topic-grid" role="list">
           <li>
             <a class="topic-card" href="e-post.html">
-              <img src="assets/illustrations/e-post.png" class="topic-card-image" alt="" width="480" height="480" loading="lazy" decoding="async">
+              <img src="assets/illustrations/e-post.svg" class="topic-card-image" alt="" width="800" height="400" loading="lazy" decoding="async">
               <span class="topic-card-copy">
                 <strong>E-post</strong>
                 <span class="topic-card-description">Vähem tarbetuid kirju, manuseid ja koopiaid.</span>
@@ -60,7 +61,7 @@
           </li>
           <li>
             <a class="topic-card" href="videod.html">
-              <img src="assets/illustrations/videod.png" class="topic-card-image" alt="" width="480" height="480" loading="lazy" decoding="async">
+              <img src="assets/illustrations/videod.svg" class="topic-card-image" alt="" width="800" height="400" loading="lazy" decoding="async">
               <span class="topic-card-copy">
                 <strong>Videod</strong>
                 <span class="topic-card-description">Voogedastus, veebikoosolekud ja videokvaliteet.</span>
@@ -69,7 +70,7 @@
           </li>
           <li>
             <a class="topic-card" href="sotsiaalmeedia.html">
-              <img src="assets/illustrations/sotsiaalmeedia.png" class="topic-card-image" alt="" width="480" height="480" loading="lazy" decoding="async">
+              <img src="assets/illustrations/sotsiaalmeedia.svg" class="topic-card-image" alt="" width="800" height="400" loading="lazy" decoding="async">
               <span class="topic-card-copy">
                 <strong>Sotsiaalmeedia</strong>
                 <span class="topic-card-description">Vähem automaatesitust ja teadlikum sisujagamine.</span>
@@ -78,7 +79,7 @@
           </li>
           <li>
             <a class="topic-card" href="andmekeskused.html">
-              <img src="assets/illustrations/andmekeskused.png" class="topic-card-image" alt="" width="480" height="480" loading="lazy" decoding="async">
+              <img src="assets/illustrations/andmekeskused.svg" class="topic-card-image" alt="" width="800" height="400" loading="lazy" decoding="async">
               <span class="topic-card-copy">
                 <strong>Andmekeskused</strong>
                 <span class="topic-card-description">Mis jääb pilvesalvestuse, serverite ja jahutuse taha?</span>
@@ -87,7 +88,7 @@
           </li>
           <li>
             <a class="topic-card" href="tehisintellekt.html">
-              <img src="assets/illustrations/tehisintellekt.png" class="topic-card-image" alt="" width="480" height="480" loading="lazy" decoding="async">
+              <img src="assets/illustrations/tehisintellekt.svg" class="topic-card-image" alt="" width="800" height="400" loading="lazy" decoding="async">
               <span class="topic-card-copy">
                 <strong>Tehisintellekt</strong>
                 <span class="topic-card-description">Vali ülesandele sobiv mudel ja väljund.</span>
@@ -96,7 +97,7 @@
           </li>
           <li>
             <a class="topic-card" href="asjade-internet.html">
-              <img src="assets/illustrations/asjade-internet.png" class="topic-card-image" alt="" width="480" height="480" loading="lazy" decoding="async">
+              <img src="assets/illustrations/asjade-internet.svg" class="topic-card-image" alt="" width="800" height="400" loading="lazy" decoding="async">
               <span class="topic-card-copy">
                 <strong>Asjade internet</strong>
                 <span class="topic-card-description">Nutikate seadmete andmevahetus ja kasutusiga.</span>
@@ -105,7 +106,7 @@
           </li>
           <li>
             <a class="topic-card" href="e-jaatmed.html">
-              <img src="assets/illustrations/e-jaatmed.png" class="topic-card-image" alt="" width="480" height="480" loading="lazy" decoding="async">
+              <img src="assets/illustrations/e-jaatmed.svg" class="topic-card-image" alt="" width="800" height="400" loading="lazy" decoding="async">
               <span class="topic-card-copy">
                 <strong>E-jäätmed</strong>
                 <span class="topic-card-description">Kasuta kauem, paranda ja anna seade õigesse kohta.</span>
@@ -161,56 +162,59 @@
           <h2 id="moistete-pealkiri">Olulised mõisted</h2>
           <p>Digiprügi on digisisu, mida enam ei vajata, kuid mida hoitakse endiselt seadmes või pilves. Failide säilitamine ja edastamine vajavad elektrit ning taristut.</p>
         </div>
-        <dl class="glossary">
-          <div id="tumeandmed">
-            <dt>Tumeandmed</dt>
-            <dd>Andmed, mida kogutakse ja hoitakse, kuid hiljem ei kasutata.</dd>
+        <details class="glossary-list">
+          <summary>Vaata 12 mõistet</summary>
+          <div class="glossary">
+            <details id="tumeandmed">
+              <summary>Tumeandmed</summary>
+              <p class="disclosure-body">Andmed, mida kogutakse ja hoitakse, kuid hiljem ei kasutata.</p>
+            </details>
+            <details id="pilv">
+              <summary>Pilv</summary>
+              <p class="disclosure-body">Teenusepakkuja serverid ja teenused, millele pääseb ligi interneti kaudu.</p>
+            </details>
+            <details id="server">
+              <summary>Server</summary>
+              <p class="disclosure-body">Arvuti või programm, mis pakub teistele seadmetele andmeid või teenuseid.</p>
+            </details>
+            <details id="andmekeskus">
+              <summary>Andmekeskus</summary>
+              <p class="disclosure-body">Hoone, kus töötavad serverid, võrguseadmed, elektrisüsteemid ja jahutus.</p>
+            </details>
+            <details id="voogedastus">
+              <summary>Voogedastus</summary>
+              <p class="disclosure-body">Heli kuulamine või video vaatamine nii, et esitus algab enne kogu faili allalaadimist.</p>
+            </details>
+            <details id="iot">
+              <summary>Asjade internet</summary>
+              <p class="disclosure-body">Võrku ühendatud seadmed, mis koguvad ja vahetavad andmeid, näiteks nutikellad ja hooneandurid.</p>
+            </details>
+            <details id="kilovatt-tund">
+              <summary>Kilovatt-tund (kWh)</summary>
+              <p class="disclosure-body">Energiaühik. Üks kilovatt-tund kulub, kui ühe kilovati võimsusega seade töötab tund aega.</p>
+            </details>
+            <details id="co2e">
+              <summary>Süsinikdioksiidi ekvivalent (CO₂e)</summary>
+              <p class="disclosure-body">Ühik, mis väljendab eri kasvuhoonegaaside kliimamõju võrdväärse süsinikdioksiidi kogusena.</p>
+            </details>
+            <details id="veejalajalg">
+              <summary>Veejalajälg</summary>
+              <p class="disclosure-body">Otsene ja kaudne veekasutus. Digitegevuses võib vett kuluda näiteks jahutamisel, elektri tootmisel ja seadmete valmistamisel.</p>
+            </details>
+            <details id="jaaksoojus">
+              <summary>Jääksoojus</summary>
+              <p class="disclosure-body">Seadmete töös tekkiv soojus, mida saab sobivatel tingimustel näiteks kütmiseks kasutada.</p>
+            </details>
+            <details id="olelusring">
+              <summary>Olelusring</summary>
+              <p class="disclosure-body">Seadme eluetapid toorme hankimisest ja tootmisest kuni kasutuselt kõrvaldamiseni.</p>
+            </details>
+            <details id="elektroonikajaatmed">
+              <summary>E-jäätmed</summary>
+              <p class="disclosure-body">Kasutuselt kõrvaldatud elektri- ja elektroonikaseadmed, näiteks vanad telefonid ja arvutid.</p>
+            </details>
           </div>
-          <div id="pilv">
-            <dt>Pilv</dt>
-            <dd>Teenusepakkuja serverid ja teenused, millele pääseb ligi interneti kaudu.</dd>
-          </div>
-          <div id="server">
-            <dt>Server</dt>
-            <dd>Arvuti või programm, mis pakub teistele seadmetele andmeid või teenuseid.</dd>
-          </div>
-          <div id="andmekeskus">
-            <dt>Andmekeskus</dt>
-            <dd>Hoone, kus töötavad serverid, võrguseadmed, elektrisüsteemid ja jahutus.</dd>
-          </div>
-          <div id="voogedastus">
-            <dt>Voogedastus</dt>
-            <dd>Heli kuulamine või video vaatamine nii, et esitus algab enne kogu faili allalaadimist.</dd>
-          </div>
-          <div id="iot">
-            <dt>Asjade internet</dt>
-            <dd>Võrku ühendatud seadmed, mis koguvad ja vahetavad andmeid, näiteks nutikellad ja hooneandurid.</dd>
-          </div>
-          <div id="kilovatt-tund">
-            <dt>Kilovatt-tund (kWh)</dt>
-            <dd>Energiaühik. Üks kilovatt-tund kulub, kui ühe kilovati võimsusega seade töötab tund aega.</dd>
-          </div>
-          <div id="co2e">
-            <dt>Süsinikdioksiidi ekvivalent (CO₂e)</dt>
-            <dd>Ühik, mis väljendab eri kasvuhoonegaaside kliimamõju võrdväärse süsinikdioksiidi kogusena.</dd>
-          </div>
-          <div id="veejalajalg">
-            <dt>Veejalajälg</dt>
-            <dd>Otsene ja kaudne veekasutus. Digitegevuses võib vett kuluda näiteks jahutamisel, elektri tootmisel ja seadmete valmistamisel.</dd>
-          </div>
-          <div id="jaaksoojus">
-            <dt>Jääksoojus</dt>
-            <dd>Seadmete töös tekkiv soojus, mida saab sobivatel tingimustel näiteks kütmiseks kasutada.</dd>
-          </div>
-          <div id="olelusring">
-            <dt>Olelusring</dt>
-            <dd>Seadme eluetapid toorme hankimisest ja tootmisest kuni kasutuselt kõrvaldamiseni.</dd>
-          </div>
-          <div id="elektroonikajaatmed">
-            <dt>E-jäätmed</dt>
-            <dd>Kasutuselt kõrvaldatud elektri- ja elektroonikaseadmed, näiteks vanad telefonid ja arvutid.</dd>
-          </div>
-        </dl>
+        </details>
       </div>
     </section>
     <section class="section about" id="projektist" aria-labelledby="projekti-pealkiri">

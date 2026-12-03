@@ -8,6 +8,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/tlu-logo.svg">
   <link rel="stylesheet" href="assets/styles.css">
   <script src="assets/quiz.js" defer></script>
+  <script src="assets/reader.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#sisu">Liigu põhisisu juurde</a>
@@ -35,32 +36,73 @@
         </ol>
       </nav>
       <section class="topic-hero" aria-labelledby="teema">
-        <div>
+        <div class="topic-title">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="7" rx="1"/><rect x="3" y="13" width="18" height="7" rx="1"/><path d="M7 7.5h2m-2 9h2m5-9h3m-3 9h3"/></svg>
-          <h1 id="teema">Andmekeskused</h1>
-          <p class="lead"><a href="index.html#pilv">Pilves</a> olevad failid asuvad füüsilistes andmekeskustes. Serverid ja võrguseadmed vajavad elektrit ning eraldavad soojust. Mõju sõltub muu hulgas elektri päritolust, jahutusviisist ja asukohast.</p>
-          <aside class="stat" aria-label="Võtmenumber">
-            <strong class="stat-value">1,5%</strong>
-            <p>maailma elektritarbimisest kulus Rahvusvahelise Energiaagentuuri hinnangul 2024. aastal andmekeskustele ehk ligikaudu 415 TWh.</p>
-            <a href="https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai">Allikas: Rahvusvaheline Energiaagentuur (2025)</a>
-          </aside>
+          <h1 id="teema">Andme- ja arvutuskeskused</h1>
         </div>
-        <figure class="topic-art">
-          <img src="assets/illustrations/andmekeskused.png" alt="Serverid andmekeskuse seadmeriiulis." width="480" height="480">
-        </figure>
+        <div>
+          <p class="lead"><a href="index.html#pilv">Pilves</a> olevad failid asuvad füüsilistes andmekeskustes. Arvutuskeskustes kasutatakse servereid ka mahukateks teadusarvutusteks ja tehisaru treenimiseks. Serverid ja võrguseadmed vajavad elektrit ning eraldavad soojust. Mõju sõltub muu hulgas elektri päritolust, jahutusviisist ja asukohast.</p>
+        </div>
+        <aside class="stat" aria-label="Võtmenumber">
+          <strong class="stat-value">1,5%</strong>
+          <p>maailma elektritarbimisest kulus Rahvusvahelise Energiaagentuuri hinnangul 2024. aastal andmekeskustele ehk ligikaudu 415 TWh.</p>
+          <a href="https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai">Allikas: Rahvusvaheline Energiaagentuur (2025)</a>
+        </aside>
       </section>
       <nav class="on-page" aria-label="Sellel teemalehel">
         <ul class="nav-list" role="list">
+          <li><a href="#skeem">Kuhu kulub?</a></li>
           <li><a href="#uuringud">Uuringud ja arvud</a></li>
           <li><a href="#faktid">Kas teadsid?</a></li>
-          <li><a href="#skeem">Kuhu kulub?</a></li>
           <li><a href="#soovitused">Mida teha?</a></li>
 
+          <li><a href="#proovi">Proovi ise</a></li>
           <li><a href="#kontrolli">Kontrolli end</a></li>
           <li><a href="#allikad">Allikad</a></li>
         </ul>
       </nav>
     </div>
+    <section class="topic-section" id="skeem" aria-labelledby="skeemi-pealkiri">
+      <div class="wrap">
+        <h2 id="skeemi-pealkiri">Kuhu kulub?</h2>
+        <p>Avades pilvefaili, kasutad korraga mitut andmekeskuse süsteemi.</p>
+        <figure class="diagram">
+          <img src="assets/illustrations/andmekeskused.svg" alt="Kiibi tootmine, elektrivarustus, serverid ja jahutus." width="800" height="400">
+          <div class="diagram-points" role="group" aria-label="Skeemi osad" hidden>
+            <button type="button" class="diagram-point" style="--diagram-x: 12%" aria-label="1. Seadmete tootmine" aria-controls="skeemi-osa-1" aria-expanded="false">1</button>
+            <button type="button" class="diagram-point" style="--diagram-x: 37%" aria-label="2. Elektrivarustus" aria-controls="skeemi-osa-2" aria-expanded="false">2</button>
+            <button type="button" class="diagram-point" style="--diagram-x: 63%" aria-label="3. Serverid ja salvestus" aria-controls="skeemi-osa-3" aria-expanded="false">3</button>
+            <button type="button" class="diagram-point" style="--diagram-x: 88%" aria-label="4. Jahutus" aria-controls="skeemi-osa-4" aria-expanded="false">4</button>
+          </div>
+        </figure>
+        <ol class="flow flow-four" role="list">
+          <li>
+            <details id="skeemi-osa-1">
+              <summary>Seadmete tootmine</summary>
+              <div class="disclosure-body"><p>Serverite, kiipide ja salvestusseadmete valmistamiseks kulub energiat, vett ja materjale. Pikem kasutusiga võib lükata asendusseadme tootmist edasi. Näitearvutuses käsitlesid <a href="https://doi.org/10.1016/j.cles.2025.100223">Zhang jt (2025)</a> ühe suure andmekeskuse 25-aastast olelusringi.</p></div>
+            </details>
+          </li>
+          <li>
+            <details id="skeemi-osa-2">
+              <summary>Elektrivarustus</summary>
+              <div class="disclosure-body"><p>Serverid, võrk ja jahutus töötavad elektriga. Kliimamõju sõltub elektrisüsteemist. Ka vee kasutamine elektri tootmiseks lisandub andmekeskuse kaudsesse veejalajälge. <a href="#uuringud">Vaata elektritarbimise ja jahutuse võrdlust.</a></p></div>
+            </details>
+          </li>
+          <li>
+            <details id="skeemi-osa-3">
+              <summary>Serverid ja salvestus</summary>
+              <div class="disclosure-body"><p>Serverid töötlevad päringuid ja salvestusseadmed hoiavad faile ning varukoopiaid. Ressursikulu mõjutavad nii töökoormus kui ka valitud riistvara. Korrastamisel lähtuge failide otstarbest, ligipääsust ja säilitamiskorrast.</p></div>
+            </details>
+          </li>
+          <li>
+            <details id="skeemi-osa-4">
+              <summary>Jahutus</summary>
+              <div class="disclosure-body"><p>Jahutusseadmed juhivad arvutitest eralduva soojuse välja. Osa lahendusi kasutab jahutamiseks vett. Jahutusviisi valikul mõjutavad tulemust kohalik kliima, vee kättesaadavus ja võimalus jääksoojust kasutada.</p></div>
+            </details>
+          </li>
+        </ol>
+      </div>
+    </section>
     <section class="topic-section" id="uuringud" aria-labelledby="uuringute-pealkiri">
       <div class="wrap">
         <div class="research-heading">
@@ -71,25 +113,53 @@
           <div class="article-copy">
             <h3>Elektritarbimine maailmas</h3>
             <p>Rahvusvahelise Energiaagentuuri 2025. aasta aruande järgi tarbisid andmekeskused 2024. aastal ligikaudu 415 TWh elektrit ehk umbes 1,5% maailma elektritarbimisest. Aruande põhistsenaariumis jõuab tarbimine 2030. aastal umbes 945 TWh-ni. See oleks 530 TWh rohkem ja umbes 2,3 korda 2024. aasta tase. Prognoos sõltub muu hulgas tehisaru kasutuse kasvust ja riistvara tõhususest.</p>
-            <p>Sama aruanne toob <a href="https://www.iea.org/reports/energy-and-ai/energy-supply-for-ai">elektri pakkumise peatükis</a> 2024. aasta kohta välja ka 460 TWh. See arv kirjeldab andmekeskuste varustamiseks vajalikku elektritootmist. Joonisel on mõlema aasta puhul kasutatud sama mõõdikut, andmekeskuste elektritarbimist.</p>
+            <p>Sama aruanne toob <a href="https://www.iea.org/reports/energy-and-ai/energy-supply-for-ai">elektri pakkumise peatükis</a> 2024. aasta kohta välja ka 460 TWh. See arv kirjeldab andmekeskuste varustamiseks vajalikku elektritootmist. Elektritarbimise joonisel on mõlema aasta puhul kasutatud sama mõõdikut, andmekeskuste elektritarbimist.</p>
           </div>
-          <div class="chart-stack">
-            <figure class="data-figure">
-              <figcaption>Andmekeskuste elektritarbimine maailmas</figcaption>
-              <p class="data-context">2024. aasta hinnang ja 2030. aasta põhistsenaarium. Teravatt-tundides (TWh).</p>
-              <ul class="data-bars" role="list">
-                <li>
-                  <div class="data-label"><span>2024 · hinnang</span><strong>415 TWh</strong></div>
-                  <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 41.500%"></span></div>
-                </li>
-                <li>
-                  <div class="data-label"><span>2030 · prognoos</span><strong>945 TWh</strong></div>
-                  <div class="data-track" aria-hidden="true"><span class="data-bar estimate" style="--share: 94.500%"></span></div>
-                </li>
-              </ul>
-              <div class="data-scale" aria-hidden="true"><span>0</span><span>1000 TWh</span></div>
-              <p class="data-source"><a href="https://www.iea.org/reports/energy-and-ai/executive-summary">Rahvusvaheline Energiaagentuur (2025), kokkuvõte</a></p>
-            </figure>
+          <div class="chart-stack" data-switcher>
+            <div class="switcher-options" role="group" aria-label="Vali andmevaade" hidden>
+              <button type="button" aria-controls="andmevaade-1" aria-pressed="false">Elektritarbimine maailmas</button>
+              <button type="button" aria-controls="andmevaade-2" aria-pressed="false">Elekter ja jahutus</button>
+            </div>
+            <div class="switcher-panel" id="andmevaade-1">
+              <figure class="data-figure">
+                <figcaption>Andmekeskuste elektritarbimine maailmas</figcaption>
+                <p class="data-context">2024. aasta hinnang ja 2030. aasta põhistsenaarium. Teravatt-tundides (TWh).</p>
+                <ul class="data-bars" role="list">
+                  <li>
+                    <div class="data-label"><span>2024 · hinnang</span><strong>415 TWh</strong></div>
+                    <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 41.500%"></span></div>
+                  </li>
+                  <li>
+                    <div class="data-label"><span>2030 · prognoos</span><strong>945 TWh</strong></div>
+                    <div class="data-track" aria-hidden="true"><span class="data-bar estimate" style="--share: 94.500%"></span></div>
+                  </li>
+                </ul>
+                <div class="data-scale" aria-hidden="true"><span>0</span><span>1000 TWh</span></div>
+                <p class="data-source"><a href="https://www.iea.org/reports/energy-and-ai/executive-summary">Rahvusvaheline Energiaagentuur (2025), kokkuvõte</a></p>
+              </figure>
+            </div>
+            <div class="switcher-panel" id="andmevaade-2">
+              <figure class="data-figure">
+                <figcaption>Kolme lahenduse mõju kliimale</figcaption>
+                <p class="data-context">Ühe Virginia andmekeskuse 25-aastase olelusringi stsenaariumid. Kliimamõju vähenemine võrreldes lähteolukorraga, %.</p>
+                <ul class="data-bars" role="list">
+                  <li>
+                    <div class="data-label"><span>Väiksema heitega elektrivõrk</span><strong>28,2%</strong></div>
+                    <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 56.400%"></span></div>
+                  </li>
+                  <li>
+                    <div class="data-label"><span>Tõhusam jahutus</span><strong>20,8%</strong></div>
+                    <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 41.600%"></span></div>
+                  </li>
+                  <li>
+                    <div class="data-label"><span>Mõlemad koos</span><strong>43,1%</strong></div>
+                    <div class="data-track" aria-hidden="true"><span class="data-bar" style="--share: 86.200%"></span></div>
+                  </li>
+                </ul>
+                <div class="data-scale" aria-hidden="true"><span>0</span><span>50%</span></div>
+                <p class="data-source"><a href="https://doi.org/10.1016/j.cles.2025.100223">Zhang jt (2025), olelusringi analüüs</a></p>
+              </figure>
+            </div>
           </div>
           <div class="article-copy">
             <h3>Miks võivad samad arvutused vajada eri koguses vett?</h3>
@@ -131,48 +201,117 @@
         </ul>
       </div>
     </section>
-    <section class="topic-section" id="skeem" aria-labelledby="skeemi-pealkiri">
-      <div class="wrap">
-        <h2 id="skeemi-pealkiri">Kuhu kulub?</h2>
-        <p>Avades pilvefaili, kasutad korraga mitut andmekeskuse süsteemi.</p>
-        <ol class="flow" role="list">
-          <li>
-            <details>
-              <summary>Salvestus</summary>
-              <div class="disclosure-body"><p>Andmekandjad hoiavad faile ja vajalikke varukoopiaid. Failide otstarbekas säilitamine aitab vältida tarbetuid koopiaid.</p></div>
-            </details>
-          </li>
-          <li>
-            <details>
-              <summary>Arvutus ja võrk</summary>
-              <div class="disclosure-body"><p>Serverid töötlevad päringuid ja võrguseadmed edastavad vastuseid. Töökoormus ning riistvara tõhusus mõjutavad elektrivajadust.</p></div>
-            </details>
-          </li>
-          <li>
-            <details>
-              <summary>Jahutus</summary>
-              <div class="disclosure-body"><p>Jahutusseadmed viivad välja arvutite eraldatud soojuse. Sõltuvalt lahendusest kasutatakse selleks õhku, vett või mõlemat.</p></div>
-            </details>
-          </li>
-        </ol>
-      </div>
-    </section>
     <section class="topic-section soft" id="soovitused" aria-labelledby="soovituste-pealkiri">
       <div class="wrap">
         <h2 id="soovituste-pealkiri">Mida teha?</h2>
-        <div class="accordion">
-            <details>
-              <summary>Hoia alles vajalikud versioonid</summary>
-              <div class="disclosure-body"><p>Leppige rühmas kokku, milline kaust on ühine töökoht ja millised versioonid tuleb säilitada. Korrastamisel arvestage varunduse ja säilitamisnõuetega.</p></div>
-            </details>
-            <details>
-              <summary>Küsi teenuse keskkonnanäitajaid</summary>
-              <div class="disclosure-body"><p>Teenuseid võrreldes küsi energiakasutuse, elektri päritolu ja veekasutuse kohta. Vaata, millised tegevused on andmetes arvesse võetud.</p></div>
-            </details>
-            <details>
-              <summary>Hinda tõhusust tervikuna</summary>
-              <div class="disclosure-body"><p>Taristu planeerimisel vaata koos serverite kasutusastet, jahutust, elektrit ja jääksoojuse kasutamise võimalust.</p></div>
-            </details>
+        <div data-switcher>
+          <div class="switcher-options" role="group" aria-label="Soovitused sihtrühma järgi" hidden>
+            <button type="button" aria-controls="soovituste-vaade-1" aria-pressed="false">Sina kasutajana</button>
+            <button type="button" aria-controls="soovituste-vaade-2" aria-pressed="false">Ülikool</button>
+          </div>
+          <div class="switcher-panel" id="soovituste-vaade-1">
+            <h3>Sina kasutajana</h3>
+            <div class="accordion">
+                <details>
+                  <summary>Hoia alles vajalikud versioonid</summary>
+                  <div class="disclosure-body"><p>Leppige rühmas kokku, milline kaust on ühine töökoht ja millised versioonid tuleb säilitada. Korrastamisel arvestage varunduse ja säilitamisnõuetega.</p></div>
+                </details>
+                <details>
+                  <summary>Küsi teenuse keskkonnanäitajaid</summary>
+                  <div class="disclosure-body"><p>Teenuseid võrreldes küsi energiakasutuse, elektri päritolu ja veekasutuse kohta. Vaata, millised tegevused on andmetes arvesse võetud.</p></div>
+                </details>
+                <details>
+                  <summary>Hinda tõhusust tervikuna</summary>
+                  <div class="disclosure-body"><p>Taristu planeerimisel vaata koos serverite kasutusastet, jahutust, elektrit ja jääksoojuse kasutamise võimalust.</p></div>
+                </details>
+            </div>
+          </div>
+          <div class="switcher-panel" id="soovituste-vaade-2">
+            <h3>Ülikool</h3>
+            <div class="accordion">
+              <details>
+                <summary>Võrdle elektrit ja jahutust koos</summary>
+                <p class="disclosure-body">Küsi pakkujatelt sama teenuse energiakulu, elektri päritolu ja jahutuse veekasutust. Kui andmed on võrreldavad, hinda ka töökoormust ja seadmete kasutusiga.</p>
+              </details>
+              <details>
+                <summary>Kavanda salvestus vastavalt kasutusele</summary>
+                <p class="disclosure-body">Hoia aktiivselt kasutatavaid õppefaile ja harva loetavaid arhivaale sobivates salvestuskihtides. Leppige kokku taastamise aeg, juurdepääs ning kustutamise ja varundamise kord.</p>
+              </details>
+              <details>
+                <summary>Mõõda serverite kasutust</summary>
+                <p class="disclosure-body">Taristut planeerides vaata, kui suur osa serverite võimsusest on tegelikult kasutusel ja millal koormus kasvab. Kaalu tööde koondamist ning seadmete hilisemat väljavahetamist, kui töökindlus seda lubab.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="topic-section" id="proovi" aria-labelledby="proovi-pealkiri">
+      <div class="wrap">
+        <h2 id="proovi-pealkiri">Proovi ise. Rühmatöö pilves</h2>
+        <p>Sinu rühm koostab esitlust. Vaata nelja järjestikust olukorda, vali sobiv lahendus ja ava selle tagasiside.</p>
+        <div data-scenario>
+          <div class="scenario-step">
+            <h3 tabindex="-1">Saadad parandatud faili rühmale</h3>
+            <p>Parandasid esitlust ja ülejäänud rühm peab veel slaide täiendama.</p>
+            <div class="accordion">
+              <details name="valik-1">
+                <summary>Jagan ühist tööfaili lingina</summary>
+                <p class="disclosure-body">Üks tööversioon vähendab versioonide segiajamist. Kontrolli, et rühma liikmetel oleks avaldamiseks või muutmiseks sobiv ligipääs.</p>
+              </details>
+              <details name="valik-1">
+                <summary>Saadan faili igale liikmele manusena</summary>
+                <p class="disclosure-body">Rühm saab mitu eraldi töökoopiat ja peab parandused hiljem ühendama. Kui internetiühendus pole takistuseks, sobib selles olukorras paremini ühine tööfail.</p>
+              </details>
+            </div>
+          </div>
+          <div class="scenario-step">
+            <h3 tabindex="-1">Kaustas on kolm identset koopiat</h3>
+            <p>Failide pealkirjad erinevad, kuid sisu on sama. Üks fail on juba kõigile jagatud.</p>
+            <div class="accordion">
+              <details name="valik-2">
+                <summary>Kontrollin ligipääsu ja lepime alles jääva faili kokku</summary>
+                <p class="disclosure-body">Nii saab eemaldada tarbetud koopiad ja jätkata õige faili kasutamist. Arvestada tuleb ka säilitamiskorra ja vajaliku varukoopiaga.</p>
+              </details>
+              <details name="valik-2">
+                <summary>Eemaldan kõik kolm faili</summary>
+                <p class="disclosure-body">Sel juhul kaob ka rühmale vajalik tööfail. Korrastamist alusta sellest, et määrad, milline fail on põhidokument.</p>
+              </details>
+            </div>
+          </div>
+          <div class="scenario-step">
+            <h3 tabindex="-1">Kursusetöö on hinnatud</h3>
+            <p>Rühmal on vaja hoida lõpptulemust ja taustmaterjal ei pruugi enam kasutust leida.</p>
+            <div class="accordion">
+              <details name="valik-3">
+                <summary>Jätan alles nõutud failid ning kontrollin üle ajutised versioonid</summary>
+                <p class="disclosure-body">Nii jääb alles hindamiseks või dokumenteerimiseks vajalik info. Ajutiste koopiate eemaldamiseks küsi vajaduse korral kausta omanikult.</p>
+              </details>
+              <details name="valik-3">
+                <summary>Sünkroonin kogu töökausta kõigisse oma seadmetesse</summary>
+                <p class="disclosure-body">Pidev sünkroonimine on mõistlik aktiivselt kasutatavate failide puhul. Lõpetatud töö ajutised versioonid ei pea igas seadmes eraldi olema.</p>
+              </details>
+            </div>
+          </div>
+          <div class="scenario-step">
+            <h3 tabindex="-1">Valite järgmiseks kursuseks pilveteenust</h3>
+            <p>Kaks teenust pakuvad õppimiseks sama hinnaga võrdväärseid võimalusi.</p>
+            <div class="accordion">
+              <details name="valik-4">
+                <summary>Võrdlen piirkonda, säilitamist ja avaldatud ressursikulu</summary>
+                <p class="disclosure-body">Küsi võrreldavaid näitajaid ning vaata, kas neid mõõdetakse sama töökoormuse ja ajavahemiku kohta.</p>
+              </details>
+              <details name="valik-4">
+                <summary>Lähtun ainult sellest, kui palju gigabaite teenus lubab</summary>
+                <p class="disclosure-body">Mahupiir aitab eelarvet hinnata. Keskkonnamõju kohta on lisaks vaja andmeid näiteks elektri, jahutuse ja failide säilitamise kohta.</p>
+              </details>
+            </div>
+          </div>
+          <div class="scenario-controls" hidden>
+            <p role="status"></p>
+            <button type="button" class="button secondary" data-previous>Eelmine olukord</button>
+            <button type="button" class="button" data-next>Järgmine olukord</button>
+          </div>
         </div>
       </div>
     </section>
@@ -235,6 +374,7 @@
                 <li><span lang="en">Siddik, M. A. B., Shehabi, A., &amp; Marston, L. (2021). The environmental footprint of data centers in the United States. <cite>Environmental Research Letters, 16(6), 064017.</cite></span><br><a class="reference-link" href="https://doi.org/10.1088/1748-9326/abfba1">https://doi.org/10.1088/1748-9326/abfba1</a></li>
                 <li><span lang="en">Güngül, M., Gökçül, C., &amp; Eicker, U. (2023). Sustainability analysis of zero energy consumption data centers with free cooling, waste heat reuse and renewable energy systems: A feasibility study. <cite>Energy, 262, 125495.</cite></span><br><a class="reference-link" href="https://doi.org/10.1016/j.energy.2022.125495">https://doi.org/10.1016/j.energy.2022.125495</a></li>
                 <li><span lang="en">International Energy Agency. (2025). Energy and AI. <cite>Peatükk „Energy supply for AI“.</cite></span><br><a class="reference-link" href="https://www.iea.org/reports/energy-and-ai/energy-supply-for-ai">https://www.iea.org/reports/energy-and-ai/energy-supply-for-ai</a></li>
+                <li><span lang="en">Zhang, M., Carbajales-Dale, M., Ma, X., Guo, L., &amp; Fan, C. (2025). Cleaner grid or smarter cooling? Environmental impact trade-offs of a data center using the life cycle assessment method. <cite>Cleaner Energy Systems, 12, 100223.</cite></span><br><a class="reference-link" href="https://doi.org/10.1016/j.cles.2025.100223">https://doi.org/10.1016/j.cles.2025.100223</a></li>
               </ul></div>
             </details>
         </div>
