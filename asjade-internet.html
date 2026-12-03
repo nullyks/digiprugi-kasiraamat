@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nutikate seadmete andmevahetus ja kasutusiga.">
+  <title>Asjade internet | Digiprügi käsiraamat</title>
+  <link rel="icon" type="image/svg+xml" href="assets/tlu-logo.svg">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/quiz.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#sisu">Liigu põhisisu juurde</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="brand" href="index.html">
+        <img src="assets/tlu-logo.svg" alt="Tallinna Ülikool" width="292" height="60">
+        <span class="brand-label">ELU projekt</span>
+      </a>
+      <nav aria-label="Peamenüü">
+        <ul class="nav-list" role="list">
+          <li><a href="index.html#teemad">Teemad</a></li>
+          <li><a href="index.html#moisted">Mõisted</a></li>
+          <li><a href="index.html#projektist">Projektist</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="sisu" tabindex="-1">
+    <div class="wrap">
+      <nav class="breadcrumbs" aria-label="Asukoht käsiraamatus">
+        <ol role="list">
+          <li><a href="index.html">Digiprügi käsiraamat</a></li>
+          <li aria-current="page">Asjade internet</li>
+        </ol>
+      </nav>
+      <section class="topic-hero" aria-labelledby="teema">
+        <div>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="2"/><circle cx="5" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m6.5 6.5 4 4m3 3 4 4m0-11-4 4m-3 3-4 4"/></svg>
+          <h1 id="teema">Asjade internet</h1>
+          <p class="lead">Nutikellad, termostaadid ja hooneandurid koguvad ning jagavad andmeid. Ühe seadme energiakulu võib olla väike. Suure võrgu mõju kujuneb seadmete arvust, andmeedastusest ja kogu kasutuseast.</p>
+        </div>
+        <aside class="stat" aria-label="Võtmenumber">
+          <strong class="stat-value">8,55 korda</strong>
+          <p>suurem oli ühe andmepaketi hinnanguline CO₂-heide LoRa anduri kahe raadioside seadistuse (SF12 ja SF7) võrdluses.</p>
+          <a href="https://doi.org/10.1002/dac.70602">Allikas: Barbosa jt (2026)</a>
+        </aside>
+      </section>
+      <nav class="on-page" aria-label="Sellel teemalehel">
+        <ul class="nav-list" role="list">
+          <li><a href="#faktid">Kas teadsid?</a></li>
+          <li><a href="#skeem">Kuhu kulub?</a></li>
+          <li><a href="#soovitused">Mida teha?</a></li>
+
+          <li><a href="#kontrolli">Kontrolli end</a></li>
+          <li><a href="#allikad">Allikad</a></li>
+        </ul>
+      </nav>
+    </div>
+    <section class="topic-section soft" id="faktid" aria-labelledby="faktide-pealkiri">
+      <div class="wrap">
+        <h2 id="faktide-pealkiri">Kas teadsid?</h2>
+        <p>Ava kaart, et lugeda selgitust.</p>
+        <ul class="fact-grid" role="list">
+          <li>
+            <details>
+              <summary>Seadistus mõjutab energiakulu</summary>
+              <div class="disclosure-body"><p>LoRa anduri mudeldamisel mõjutas raadiosignaali seadistus andmepaketi saatmise aega ja energiakulu. Tulemust ei saa ühe arvuna kanda üle kõigile nutiseadmetele.</p><p><a href="https://doi.org/10.1002/dac.70602">Loe selle fakti allikat</a></p></div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>Mõõtmise sagedus loeb</summary>
+              <div class="disclosure-body"><p>Kui väärtus muutub aeglaselt, võib piisata harvemast mõõtmisest või korraga mitme mõõtmistulemuse saatmisest. Mõõtmissagedus peab vastama rakenduse vajadusele.</p><p><a href="https://doi.org/10.1007/s43926-023-00051-4">Loe selle fakti allikat</a></p></div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>Kasu sõltub kasutusest</summary>
+              <div class="disclosure-body"><p>Ruumiandur võib aidata vähendada liigset kütmist. Mõju hinnates tuleb arvesse võtta ka andurite tootmist, hooldust ja kasutuselt kõrvaldamist.</p><p><a href="https://doi.org/10.3390/s23031537">Loe selle fakti allikat</a></p></div>
+            </details>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="topic-section" id="skeem" aria-labelledby="skeemi-pealkiri">
+      <div class="wrap">
+        <h2 id="skeemi-pealkiri">Kuhu kulub?</h2>
+        <p>Ühendatud anduri töö koosneb mõõtmisest, sidepidamisest ja andmete töötlemisest.</p>
+        <ol class="flow" role="list">
+          <li>
+            <details>
+              <summary>Andur</summary>
+              <div class="disclosure-body"><p>Andur mõõdab näiteks temperatuuri. Aku või vooluvõrk toidab mõõtmist, andmete töötlemist ja raadiosidet.</p></div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>Ühendus</summary>
+              <div class="disclosure-body"><p>Traadita võrk toimetab mõõtmistulemuse lüüsi või vastuvõtjasse. Saatmiskulu sõltub sideviisist, seadistusest ja saatmissagedusest.</p></div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>Andmeteenus</summary>
+              <div class="disclosure-body"><p>Tulemused kogutakse ja töödeldakse näiteks juhtpaneelil. Vajalike andmete valik määrab, mida hoitakse ja kui kaua.</p></div>
+            </details>
+          </li>
+        </ol>
+      </div>
+    </section>
+    <section class="topic-section soft" id="soovitused" aria-labelledby="soovituste-pealkiri">
+      <div class="wrap">
+        <h2 id="soovituste-pealkiri">Mida teha?</h2>
+        <div class="accordion">
+            <details>
+              <summary>Hinda, kas ühendust on vaja</summary>
+              <div class="disclosure-body"><p>Enne nutiseadme soetamist sõnasta probleem, mida see lahendab. Uuri, kas sama tulemuse saab olemasoleva seadmega.</p></div>
+            </details>
+            <details>
+              <summary>Kogu vajalikku mõõteinfot</summary>
+              <div class="disclosure-body"><p>Vali kasutusolukorrale sobiv mõõtmis- ja saatmissagedus. Katseta puhkeolekut ajal, mil seade ei pea mõõtma ega andmeid edastama.</p></div>
+            </details>
+            <details>
+              <summary>Kavanda hooldus ja kasutuse lõpp</summary>
+              <div class="disclosure-body"><p>Eelista seadet, mida saab hooldada ja uuendada. Pane kirja, kes seda hooldab ning kuhu seade kasutuse lõppedes antakse.</p></div>
+            </details>
+        </div>
+      </div>
+    </section>
+    <section class="topic-section" id="kontrolli" aria-labelledby="kontrolli-pealkiri">
+      <div class="wrap">
+        <h2 id="kontrolli-pealkiri">Kontrolli end</h2>
+        <p>Vali iga küsimuse juures üks vastus.</p>
+        <form class="quiz" aria-label="Enesekontroll" hidden>
+          <fieldset data-answer="0" data-explanation="Ülesandele vastav sagedus vähendab tarbetuid mõõtmisi ja edastusi.">
+            <legend>1. Milline on sobiv vaikeseade aeglaselt muutuva ruumitemperatuuri mõõtmiseks?</legend>
+            <label class="option"><input type="radio" name="kusimus-1" value="0" required> Saada andmeid nii sageli, kui ülesande täitmiseks vaja.</label>
+            <label class="option"><input type="radio" name="kusimus-1" value="1" required> Saada andmeid alati iga sekundi järel.</label>
+            <p class="feedback"></p>
+          </fieldset>
+          <fieldset data-answer="1" data-explanation="Kasu ja keskkonnamõju selguvad kogu süsteemi olelusringi arvestades.">
+            <legend>2. Mida hinnata enne uue andurivõrgu paigaldamist?</legend>
+            <label class="option"><input type="radio" name="kusimus-2" value="0" required> Ainult anduri ostuhinda.</label>
+            <label class="option"><input type="radio" name="kusimus-2" value="1" required> Süsteemi kasu ning seadmete, võrgu ja hoolduse kulu.</label>
+            <p class="feedback"></p>
+          </fieldset>
+          <fieldset data-answer="0" data-explanation="Hooldus ja parandamine võivad vähendada asendusseadmete vajadust.">
+            <legend>3. Miks on parandatav seade eelistatud?</legend>
+            <label class="option"><input type="radio" name="kusimus-3" value="0" required> Selle kasutusiga saab pikendada.</label>
+            <label class="option"><input type="radio" name="kusimus-3" value="1" required> Seade muutub parandades automaatselt energiavabaks.</label>
+            <p class="feedback"></p>
+          </fieldset>
+          <div class="actions">
+            <button type="submit" class="button">Kontrolli vastuseid</button>
+            <button type="reset" class="button secondary">Alusta uuesti</button>
+          </div>
+          <p class="quiz-result" role="status"></p>
+        </form>
+        <noscript>
+          <div class="accordion">
+            <details>
+              <summary>Milline on sobiv vaikeseade aeglaselt muutuva ruumitemperatuuri mõõtmiseks?</summary>
+              <div class="disclosure-body"><p><strong>Saada andmeid nii sageli, kui ülesande täitmiseks vaja.</strong> Ülesandele vastav sagedus vähendab tarbetuid mõõtmisi ja edastusi.</p></div>
+            </details>
+            <details>
+              <summary>Mida hinnata enne uue andurivõrgu paigaldamist?</summary>
+              <div class="disclosure-body"><p><strong>Süsteemi kasu ning seadmete, võrgu ja hoolduse kulu.</strong> Kasu ja keskkonnamõju selguvad kogu süsteemi olelusringi arvestades.</p></div>
+            </details>
+            <details>
+              <summary>Miks on parandatav seade eelistatud?</summary>
+              <div class="disclosure-body"><p><strong>Selle kasutusiga saab pikendada.</strong> Hooldus ja parandamine võivad vähendada asendusseadmete vajadust.</p></div>
+            </details>
+          </div>
+        </noscript>
+      </div>
+    </section>
+    <section class="topic-section soft" id="allikad" aria-labelledby="allikate-pealkiri">
+      <div class="wrap">
+        <h2 id="allikate-pealkiri">Allikad</h2>
+        <div class="accordion">
+            <details>
+              <summary>Vaata viiteid</summary>
+              <div class="disclosure-body"><ul class="references">
+                <li><span lang="en">Barbosa, V., Alves, M., Almeida, I., Fé, I., Araujo, J., &amp; Silva, F. A. (2026). A mechanism for analyzing the energy consumption and environmental impact of LoRa sensors over time. <cite>International Journal of Communication Systems, 39, e70602.</cite></span><br><a class="reference-link" href="https://doi.org/10.1002/dac.70602">https://doi.org/10.1002/dac.70602</a></li>
+                <li><span lang="en">Quisbert-Trujillo, E., &amp; Morfouli, P. (2023). Using a data driven approach for comprehensive life cycle assessment and effective eco design of the Internet of Things: Taking LoRa-based IoT systems as examples. <cite>Discover Internet of Things, 3, 20.</cite></span><br><a class="reference-link" href="https://doi.org/10.1007/s43926-023-00051-4">https://doi.org/10.1007/s43926-023-00051-4</a></li>
+                <li><span lang="en">Baldini, E., Chessa, S., &amp; Brogi, A. (2023). Estimating the environmental impact of green IoT deployments. <cite>Sensors, 23(3), 1537.</cite></span><br><a class="reference-link" href="https://doi.org/10.3390/s23031537">https://doi.org/10.3390/s23031537</a></li>
+              </ul></div>
+            </details>
+        </div>
+      </div>
+    </section>
+    <nav class="wrap" aria-label="Teemade vahel liikumine">
+      <ul class="page-links" role="list">
+        <li><a rel="prev" href="tehisintellekt.html">Eelmine teema: Tehisintellekt</a></li>
+        <li><a href="index.html#teemad">Kõik teemad</a></li>
+        <li><a rel="next" href="e-jaatmed.html">Järgmine teema: E-jäätmed</a></li>
+      </ul>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Tallinna Ülikooli ELU projekt<br>Uuendatud <time datetime="2026-12-03">3. detsembril 2026</time></p>
+      <ul class="footer-links" role="list">
+        <li><a href="https://elu.tlu.ee/et/projektid/digiprugi-kasiraamat-tlu-le">Projekti tutvustus</a></li>
+        <li><a href="mailto:elu@tlu.ee">ELU kontakt</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

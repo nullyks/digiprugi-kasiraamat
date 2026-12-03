@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mis jääb pilvesalvestuse, serverite ja jahutuse taha?">
+  <title>Andmekeskused | Digiprügi käsiraamat</title>
+  <link rel="icon" type="image/svg+xml" href="assets/tlu-logo.svg">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/quiz.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#sisu">Liigu põhisisu juurde</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="brand" href="index.html">
+        <img src="assets/tlu-logo.svg" alt="Tallinna Ülikool" width="292" height="60">
+        <span class="brand-label">ELU projekt</span>
+      </a>
+      <nav aria-label="Peamenüü">
+        <ul class="nav-list" role="list">
+          <li><a href="index.html#teemad">Teemad</a></li>
+          <li><a href="index.html#moisted">Mõisted</a></li>
+          <li><a href="index.html#projektist">Projektist</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="sisu" tabindex="-1">
+    <div class="wrap">
+      <nav class="breadcrumbs" aria-label="Asukoht käsiraamatus">
+        <ol role="list">
+          <li><a href="index.html">Digiprügi käsiraamat</a></li>
+          <li aria-current="page">Andmekeskused</li>
+        </ol>
+      </nav>
+      <section class="topic-hero" aria-labelledby="teema">
+        <div>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="7" rx="1"/><rect x="3" y="13" width="18" height="7" rx="1"/><path d="M7 7.5h2m-2 9h2m5-9h3m-3 9h3"/></svg>
+          <h1 id="teema">Andmekeskused</h1>
+          <p class="lead"><a href="index.html#pilv">Pilves</a> olevad failid asuvad füüsilistes andmekeskustes. Serverid ja võrguseadmed vajavad elektrit ning eraldavad soojust. Mõju sõltub muu hulgas elektri päritolust, jahutusviisist ja asukohast.</p>
+        </div>
+        <aside class="stat" aria-label="Võtmenumber">
+          <strong class="stat-value">1,5%</strong>
+          <p>maailma elektritarbimisest kulus Rahvusvahelise Energiaagentuuri hinnangul 2024. aastal andmekeskustele.</p>
+          <a href="https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai">Allikas: Rahvusvaheline Energiaagentuur (2025)</a>
+        </aside>
+      </section>
+      <nav class="on-page" aria-label="Sellel teemalehel">
+        <ul class="nav-list" role="list">
+          <li><a href="#faktid">Kas teadsid?</a></li>
+          <li><a href="#skeem">Kuhu kulub?</a></li>
+          <li><a href="#soovitused">Mida teha?</a></li>
+
+          <li><a href="#kontrolli">Kontrolli end</a></li>
+          <li><a href="#allikad">Allikad</a></li>
+        </ul>
+      </nav>
+    </div>
+    <section class="topic-section soft" id="faktid" aria-labelledby="faktide-pealkiri">
+      <div class="wrap">
+        <h2 id="faktide-pealkiri">Kas teadsid?</h2>
+        <p>Ava kaart, et lugeda selgitust.</p>
+        <ul class="fact-grid" role="list">
+          <li>
+            <details>
+              <summary>Jahutus sõltub asukohast</summary>
+              <div class="disclosure-body"><p>Andmekeskuse jahutus võib vajada elektrit ja vett. Kliima, valitud tehnoloogia ning kohaliku vee kättesaadavus mõjutavad veekasutust.</p><p><a href="https://doi.org/10.1016/j.resconrec.2025.108310">Loe selle fakti allikat</a></p></div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>Veekulu võib tekkida ka mujal</summary>
+              <div class="disclosure-body"><p>Andmekeskuse otsesele veekasutusele lisandub kaudne veekasutus elektri tootmisel. Arvestus sõltub sellest, millist elektrit keskus kasutab.</p><p><a href="https://doi.org/10.1088/1748-9326/abfba1">Loe selle fakti allikat</a></p></div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>Jääksoojusel võib olla kasutus</summary>
+              <div class="disclosure-body"><p>Sobival temperatuuril või soojuspumba abil saab serverite jääksoojust suunata näiteks kaugküttevõrku. Selleks peab lähedal olema soojuse tarbija ja vajalik ühendus.</p><p><a href="https://doi.org/10.1016/j.energy.2022.125495">Loe selle fakti allikat</a></p></div>
+            </details>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="topic-section" id="skeem" aria-labelledby="skeemi-pealkiri">
+      <div class="wrap">
+        <h2 id="skeemi-pealkiri">Kuhu kulub?</h2>
+        <p>Avades pilvefaili, kasutad korraga mitut andmekeskuse süsteemi.</p>
+        <ol class="flow" role="list">
+          <li>
+            <details>
+              <summary>Salvestus</summary>
+              <div class="disclosure-body"><p>Andmekandjad hoiavad faile ja vajalikke varukoopiaid. Failide otstarbekas säilitamine aitab vältida tarbetuid koopiaid.</p></div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>Arvutus ja võrk</summary>
+              <div class="disclosure-body"><p>Serverid töötlevad päringuid ja võrguseadmed edastavad vastuseid. Töökoormus ning riistvara tõhusus mõjutavad elektrivajadust.</p></div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>Jahutus</summary>
+              <div class="disclosure-body"><p>Jahutusseadmed viivad välja arvutite eraldatud soojuse. Sõltuvalt lahendusest kasutatakse selleks õhku, vett või mõlemat.</p></div>
+            </details>
+          </li>
+        </ol>
+      </div>
+    </section>
+    <section class="topic-section soft" id="soovitused" aria-labelledby="soovituste-pealkiri">
+      <div class="wrap">
+        <h2 id="soovituste-pealkiri">Mida teha?</h2>
+        <div class="accordion">
+            <details>
+              <summary>Hoia alles vajalikud versioonid</summary>
+              <div class="disclosure-body"><p>Leppige rühmas kokku, milline kaust on ühine töökoht ja millised versioonid tuleb säilitada. Korrastamisel arvestage varunduse ja säilitamisnõuetega.</p></div>
+            </details>
+            <details>
+              <summary>Küsi teenuse keskkonnanäitajaid</summary>
+              <div class="disclosure-body"><p>Teenuseid võrreldes küsi energiakasutuse, elektri päritolu ja veekasutuse kohta. Vaata, millised tegevused on andmetes arvesse võetud.</p></div>
+            </details>
+            <details>
+              <summary>Hinda tõhusust tervikuna</summary>
+              <div class="disclosure-body"><p>Taristu planeerimisel vaata koos serverite kasutusastet, jahutust, elektrit ja jääksoojuse kasutamise võimalust.</p></div>
+            </details>
+        </div>
+      </div>
+    </section>
+    <section class="topic-section" id="kontrolli" aria-labelledby="kontrolli-pealkiri">
+      <div class="wrap">
+        <h2 id="kontrolli-pealkiri">Kontrolli end</h2>
+        <p>Vali iga küsimuse juures üks vastus.</p>
+        <form class="quiz" aria-label="Enesekontroll" hidden>
+          <fieldset data-answer="0" data-explanation="Pilveteenuse failid asuvad füüsilistel andmekandjatel.">
+            <legend>1. Kus pilvefail füüsiliselt asub?</legend>
+            <label class="option"><input type="radio" name="kusimus-1" value="0" required> Teenusepakkuja salvestusseadmes.</label>
+            <label class="option"><input type="radio" name="kusimus-1" value="1" required> Üksnes kasutaja brauseri ekraanil.</label>
+            <p class="feedback"></p>
+          </fieldset>
+          <fieldset data-answer="1" data-explanation="Vett võib kuluda kohapeal jahutuses ja mujal elektri tootmises.">
+            <legend>2. Millal võib andmekeskuse kaudne veekulu tekkida?</legend>
+            <label class="option"><input type="radio" name="kusimus-2" value="0" required> Ainult seadme esmasel paigaldamisel.</label>
+            <label class="option"><input type="radio" name="kusimus-2" value="1" required> Andmekeskusele vajaliku elektri tootmisel.</label>
+            <p class="feedback"></p>
+          </fieldset>
+          <fieldset data-answer="0" data-explanation="Soojus tuleb koguda ja tarbijani juhtida.">
+            <legend>3. Mida on vaja jääksoojuse kasutamiseks hoonete kütmisel?</legend>
+            <label class="option"><input type="radio" name="kusimus-3" value="0" required> Soojust vastu võtvat süsteemi ja sobivat ühendust.</label>
+            <label class="option"><input type="radio" name="kusimus-3" value="1" required> Üksnes seda, et server töötab terve päeva.</label>
+            <p class="feedback"></p>
+          </fieldset>
+          <div class="actions">
+            <button type="submit" class="button">Kontrolli vastuseid</button>
+            <button type="reset" class="button secondary">Alusta uuesti</button>
+          </div>
+          <p class="quiz-result" role="status"></p>
+        </form>
+        <noscript>
+          <div class="accordion">
+            <details>
+              <summary>Kus pilvefail füüsiliselt asub?</summary>
+              <div class="disclosure-body"><p><strong>Teenusepakkuja salvestusseadmes.</strong> Pilveteenuse failid asuvad füüsilistel andmekandjatel.</p></div>
+            </details>
+            <details>
+              <summary>Millal võib andmekeskuse kaudne veekulu tekkida?</summary>
+              <div class="disclosure-body"><p><strong>Andmekeskusele vajaliku elektri tootmisel.</strong> Vett võib kuluda kohapeal jahutuses ja mujal elektri tootmises.</p></div>
+            </details>
+            <details>
+              <summary>Mida on vaja jääksoojuse kasutamiseks hoonete kütmisel?</summary>
+              <div class="disclosure-body"><p><strong>Soojust vastu võtvat süsteemi ja sobivat ühendust.</strong> Soojus tuleb koguda ja tarbijani juhtida.</p></div>
+            </details>
+          </div>
+        </noscript>
+      </div>
+    </section>
+    <section class="topic-section soft" id="allikad" aria-labelledby="allikate-pealkiri">
+      <div class="wrap">
+        <h2 id="allikate-pealkiri">Allikad</h2>
+        <div class="accordion">
+            <details>
+              <summary>Vaata viiteid</summary>
+              <div class="disclosure-body"><ul class="references">
+                <li><span lang="en">International Energy Agency. (2025). Energy and AI. <cite>Peatükk „Energy demand from AI“.</cite></span><br><a class="reference-link" href="https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai">https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai</a></li>
+                <li><span lang="en">Lei, N., Lu, J., Shehabi, A., &amp; Masanet, E. (2025). The water use of data center workloads: A review and assessment of key determinants. <cite>Resources, Conservation and Recycling, 219, 108310.</cite></span><br><a class="reference-link" href="https://doi.org/10.1016/j.resconrec.2025.108310">https://doi.org/10.1016/j.resconrec.2025.108310</a></li>
+                <li><span lang="en">Siddik, M. A. B., Shehabi, A., &amp; Marston, L. (2021). The environmental footprint of data centers in the United States. <cite>Environmental Research Letters, 16(6), 064017.</cite></span><br><a class="reference-link" href="https://doi.org/10.1088/1748-9326/abfba1">https://doi.org/10.1088/1748-9326/abfba1</a></li>
+                <li><span lang="en">Güngül, M., Gökçül, C., &amp; Eicker, U. (2023). Sustainability analysis of zero energy consumption data centers with free cooling, waste heat reuse and renewable energy systems: A feasibility study. <cite>Energy, 262, 125495.</cite></span><br><a class="reference-link" href="https://doi.org/10.1016/j.energy.2022.125495">https://doi.org/10.1016/j.energy.2022.125495</a></li>
+              </ul></div>
+            </details>
+        </div>
+      </div>
+    </section>
+    <nav class="wrap" aria-label="Teemade vahel liikumine">
+      <ul class="page-links" role="list">
+        <li><a rel="prev" href="sotsiaalmeedia.html">Eelmine teema: Sotsiaalmeedia</a></li>
+        <li><a href="index.html#teemad">Kõik teemad</a></li>
+        <li><a rel="next" href="tehisintellekt.html">Järgmine teema: Tehisintellekt</a></li>
+      </ul>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Tallinna Ülikooli ELU projekt<br>Uuendatud <time datetime="2026-12-03">3. detsembril 2026</time></p>
+      <ul class="footer-links" role="list">
+        <li><a href="https://elu.tlu.ee/et/projektid/digiprugi-kasiraamat-tlu-le">Projekti tutvustus</a></li>
+        <li><a href="mailto:elu@tlu.ee">ELU kontakt</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

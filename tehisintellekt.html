@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vali ülesandele sobiv mudel ja väljund.">
+  <title>Tehisintellekt | Digiprügi käsiraamat</title>
+  <link rel="icon" type="image/svg+xml" href="assets/tlu-logo.svg">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/quiz.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#sisu">Liigu põhisisu juurde</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="brand" href="index.html">
+        <img src="assets/tlu-logo.svg" alt="Tallinna Ülikool" width="292" height="60">
+        <span class="brand-label">ELU projekt</span>
+      </a>
+      <nav aria-label="Peamenüü">
+        <ul class="nav-list" role="list">
+          <li><a href="index.html#teemad">Teemad</a></li>
+          <li><a href="index.html#moisted">Mõisted</a></li>
+          <li><a href="index.html#projektist">Projektist</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="sisu" tabindex="-1">
+    <div class="wrap">
+      <nav class="breadcrumbs" aria-label="Asukoht käsiraamatus">
+        <ol role="list">
+          <li><a href="index.html">Digiprügi käsiraamat</a></li>
+          <li aria-current="page">Tehisintellekt</li>
+        </ol>
+      </nav>
+      <section class="topic-hero" aria-labelledby="teema">
+        <div>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6" y="6" width="12" height="12" rx="1"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4m-12-5h4v4h-4z"/></svg>
+          <h1 id="teema">Tehisintellekt</h1>
+          <p class="lead">Tehisaru vajab arvutusvõimsust nii mudeli treenimiseks kui ka igale päringule vastamiseks. Energiakulu sõltub mudelist, riistvarast, väljundist ja arvutuse mahust.</p>
+        </div>
+        <aside class="stat" aria-label="Võtmenumber">
+          <strong class="stat-value">13 korda</strong>
+          <p>suurem oli mediaanne energiakulu ühe uuringu stsenaariumis, kus mudel tegi vastamiseks ligikaudu 15 korda pikema arvutuse.</p>
+          <a href="https://doi.org/10.1016/j.joule.2026.102430">Allikas: Oviedo jt (2026)</a>
+        </aside>
+      </section>
+      <nav class="on-page" aria-label="Sellel teemalehel">
+        <ul class="nav-list" role="list">
+          <li><a href="#faktid">Kas teadsid?</a></li>
+          <li><a href="#skeem">Kuhu kulub?</a></li>
+          <li><a href="#soovitused">Mida teha?</a></li>
+
+          <li><a href="#kontrolli">Kontrolli end</a></li>
+          <li><a href="#allikad">Allikad</a></li>
+        </ul>
+      </nav>
+    </div>
+    <section class="topic-section soft" id="faktid" aria-labelledby="faktide-pealkiri">
+      <div class="wrap">
+        <h2 id="faktide-pealkiri">Kas teadsid?</h2>
+        <p>Ava kaart, et lugeda selgitust.</p>
+        <ul class="fact-grid" role="list">
+          <li>
+            <details>
+              <summary>Päringul on oma kulu</summary>
+              <div class="disclosure-body"><p>Treenimisel õpib mudel andmetest. Pärast treenimist käivitatakse mudel vastuse koostamiseks iga päringu korral uuesti. Suure kasutusmahu korral võib nende päringute kogukulu olla märkimisväärne.</p><p><a href="https://doi.org/10.3390/su18031359">Loe selle fakti allikat</a></p></div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>Väljundi vorm muudab arvutusmahtu</summary>
+              <div class="disclosure-body"><p>Teksti ja pildi genereerimisel vajalikud arvutused erinevad. Võrdlusuuringutes on pildi loomine olnud paljudest tekstiülesannetest energiamahukam.</p><p><a href="https://doi.org/10.1145/3630106.3658542">Loe selle fakti allikat</a></p></div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>Veekulu sõltub taristust</summary>
+              <div class="disclosure-body"><p>Vett võib kuluda serverite jahutamisel ja elektri tootmisel. Ühe päringu veekulu kohta esitatud hinnang sõltub mudelist, ajast ja andmekeskusest.</p><p><a href="https://doi.org/10.1145/3724499">Loe selle fakti allikat</a></p></div>
+            </details>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="topic-section" id="skeem" aria-labelledby="skeemi-pealkiri">
+      <div class="wrap">
+        <h2 id="skeemi-pealkiri">Kuhu kulub?</h2>
+        <p>Vaata, kuidas päringust saab vastus ja kus tekib energiakulu.</p>
+        <ol class="flow" role="list">
+          <li>
+            <details>
+              <summary>Päring</summary>
+              <div class="disclosure-body"><p>Kasutaja saadab mudelile juhise ning vajaduse korral teksti, pildi või muu faili. Ülesande selge kirjeldus võib vähendada korduskatseid.</p></div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>Arvutus</summary>
+              <div class="disclosure-body"><p>Andmekeskuse kiibid koostavad vastuse. Mudeli suurus, arvutuse pikkus ja riistvara mõjutavad töömahtu.</p></div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>Vastus</summary>
+              <div class="disclosure-body"><p>Teenus saadab tulemuse kasutajale. Mahukam väljund võib vajada rohkem edastamist ja salvestusruumi.</p></div>
+            </details>
+          </li>
+        </ol>
+      </div>
+    </section>
+    <section class="topic-section soft" id="soovitused" aria-labelledby="soovituste-pealkiri">
+      <div class="wrap">
+        <h2 id="soovituste-pealkiri">Mida teha?</h2>
+        <div class="accordion">
+            <details>
+              <summary>Vali tööle sobiv vahend</summary>
+              <div class="disclosure-body"><p>Kasuta lihtsa ülesande jaoks otsingut, olemasolevat dokumenti või sobivat väiksemat mudelit. Vali põhjalikum arvutus siis, kui ülesanne seda vajab.</p></div>
+            </details>
+            <details>
+              <summary>Sõnasta vajadus ühe korraga</summary>
+              <div class="disclosure-body"><p>Ütle, millist tulemust, vormi ja pikkust vajad. Lisa vajalik kontekst, et vähendada tarbetuid korduspäringuid.</p></div>
+            </details>
+            <details>
+              <summary>Vali lihtsaim piisav väljund</summary>
+              <div class="disclosure-body"><p>Kui infot saab anda lause või tabeliga, kasuta seda. Genereeri pilte või videot siis, kui visuaal on ülesande jaoks vajalik.</p></div>
+            </details>
+        </div>
+      </div>
+    </section>
+    <section class="topic-section" id="kontrolli" aria-labelledby="kontrolli-pealkiri">
+      <div class="wrap">
+        <h2 id="kontrolli-pealkiri">Kontrolli end</h2>
+        <p>Vali iga küsimuse juures üks vastus.</p>
+        <form class="quiz" aria-label="Enesekontroll" hidden>
+          <fieldset data-answer="1" data-explanation="Mõlemas etapis teeb riistvara arvutusi.">
+            <legend>1. Millal kasutab tehisarumudel elektrit?</legend>
+            <label class="option"><input type="radio" name="kusimus-1" value="0" required> Ainult treenimise ajal.</label>
+            <label class="option"><input type="radio" name="kusimus-1" value="1" required> Treenimisel ja kasutajate päringutele vastamisel.</label>
+            <p class="feedback"></p>
+          </fieldset>
+          <fieldset data-answer="0" data-explanation="Lühike tekstiväljund vastab ülesandele ja väldib video genereerimist.">
+            <legend>2. Milline valik sobib, kui soovid juba olemasolevast tekstist kolme põhipunkti?</legend>
+            <label class="option"><input type="radio" name="kusimus-2" value="0" required> Palun lühikest tekstikokkuvõtet.</label>
+            <label class="option"><input type="radio" name="kusimus-2" value="1" required> Genereerin tekstist mitu videot ja valin neist ühe.</label>
+            <p class="feedback"></p>
+          </fieldset>
+          <fieldset data-answer="1" data-explanation="Tulemus kehtis uuringus võrreldud mudeli- ja kasutusstsenaariumide kohta.">
+            <legend>3. Mida ütleb uuringu 13-kordne erinevus?</legend>
+            <label class="option"><input type="radio" name="kusimus-3" value="0" required> Iga tehisarupäring kasutab sama palju energiat.</label>
+            <label class="option"><input type="radio" name="kusimus-3" value="1" required> Pikema arvutuse kulu võib konkreetses võrdluses olla palju suurem.</label>
+            <p class="feedback"></p>
+          </fieldset>
+          <div class="actions">
+            <button type="submit" class="button">Kontrolli vastuseid</button>
+            <button type="reset" class="button secondary">Alusta uuesti</button>
+          </div>
+          <p class="quiz-result" role="status"></p>
+        </form>
+        <noscript>
+          <div class="accordion">
+            <details>
+              <summary>Millal kasutab tehisarumudel elektrit?</summary>
+              <div class="disclosure-body"><p><strong>Treenimisel ja kasutajate päringutele vastamisel.</strong> Mõlemas etapis teeb riistvara arvutusi.</p></div>
+            </details>
+            <details>
+              <summary>Milline valik sobib, kui soovid juba olemasolevast tekstist kolme põhipunkti?</summary>
+              <div class="disclosure-body"><p><strong>Palun lühikest tekstikokkuvõtet.</strong> Lühike tekstiväljund vastab ülesandele ja väldib video genereerimist.</p></div>
+            </details>
+            <details>
+              <summary>Mida ütleb uuringu 13-kordne erinevus?</summary>
+              <div class="disclosure-body"><p><strong>Pikema arvutuse kulu võib konkreetses võrdluses olla palju suurem.</strong> Tulemus kehtis uuringus võrreldud mudeli- ja kasutusstsenaariumide kohta.</p></div>
+            </details>
+          </div>
+        </noscript>
+      </div>
+    </section>
+    <section class="topic-section soft" id="allikad" aria-labelledby="allikate-pealkiri">
+      <div class="wrap">
+        <h2 id="allikate-pealkiri">Allikad</h2>
+        <div class="accordion">
+            <details>
+              <summary>Vaata viiteid</summary>
+              <div class="disclosure-body"><ul class="references">
+                <li><span lang="en">Oviedo, F., Kazhamiaka, F., Choukse, E., Kim, A., Luers, A., Nakagawa, M., Bianchini, R., &amp; Lavista Ferres, J. M. (2026). Energy use of AI inference, efficiency pathways, and test-time scaling. <cite>Joule, 10(8), 102430.</cite></span><br><a class="reference-link" href="https://doi.org/10.1016/j.joule.2026.102430">https://doi.org/10.1016/j.joule.2026.102430</a></li>
+                <li><span lang="en">Oliveira, A. P., Carraquico, T., &amp; Martinez-Perez, C. (2026). Beyond efficiency: A systematic review of energy consumption and carbon footprint across the AI lifecycle. <cite>Sustainability, 18, 1359.</cite></span><br><a class="reference-link" href="https://doi.org/10.3390/su18031359">https://doi.org/10.3390/su18031359</a></li>
+                <li><span lang="en">Luccioni, A. S., Jernite, Y., &amp; Strubell, E. (2024). Power hungry processing: Watts driving the cost of AI deployment? <cite>Proceedings of the 2024 ACM Conference on Fairness, Accountability, and Transparency, 85–99.</cite></span><br><a class="reference-link" href="https://doi.org/10.1145/3630106.3658542">https://doi.org/10.1145/3630106.3658542</a></li>
+                <li><span lang="en">Li, P., Yang, J., Islam, M. A., &amp; Ren, S. (2025). Making AI less “thirsty”: Uncovering and addressing the secret water footprint of AI models. <cite>Communications of the ACM, 68(7), 54–61.</cite></span><br><a class="reference-link" href="https://doi.org/10.1145/3724499">https://doi.org/10.1145/3724499</a></li>
+              </ul></div>
+            </details>
+        </div>
+      </div>
+    </section>
+    <nav class="wrap" aria-label="Teemade vahel liikumine">
+      <ul class="page-links" role="list">
+        <li><a rel="prev" href="andmekeskused.html">Eelmine teema: Andmekeskused</a></li>
+        <li><a href="index.html#teemad">Kõik teemad</a></li>
+        <li><a rel="next" href="asjade-internet.html">Järgmine teema: Asjade internet</a></li>
+      </ul>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Tallinna Ülikooli ELU projekt<br>Uuendatud <time datetime="2026-12-03">3. detsembril 2026</time></p>
+      <ul class="footer-links" role="list">
+        <li><a href="https://elu.tlu.ee/et/projektid/digiprugi-kasiraamat-tlu-le">Projekti tutvustus</a></li>
+        <li><a href="mailto:elu@tlu.ee">ELU kontakt</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

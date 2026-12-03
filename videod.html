@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Voogedastus, veebikoosolekud ja videokvaliteet.">
+  <title>Videod | Digiprügi käsiraamat</title>
+  <link rel="icon" type="image/svg+xml" href="assets/tlu-logo.svg">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/quiz.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#sisu">Liigu põhisisu juurde</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="brand" href="index.html">
+        <img src="assets/tlu-logo.svg" alt="Tallinna Ülikool" width="292" height="60">
+        <span class="brand-label">ELU projekt</span>
+      </a>
+      <nav aria-label="Peamenüü">
+        <ul class="nav-list" role="list">
+          <li><a href="index.html#teemad">Teemad</a></li>
+          <li><a href="index.html#moisted">Mõisted</a></li>
+          <li><a href="index.html#projektist">Projektist</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="sisu" tabindex="-1">
+    <div class="wrap">
+      <nav class="breadcrumbs" aria-label="Asukoht käsiraamatus">
+        <ol role="list">
+          <li><a href="index.html">Digiprügi käsiraamat</a></li>
+          <li aria-current="page">Videod</li>
+        </ol>
+      </nav>
+      <section class="topic-hero" aria-labelledby="teema">
+        <div>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m10 9 5 3-5 3z"/></svg>
+          <h1 id="teema">Videod</h1>
+          <p class="lead">Video vaatamiseks töötavad korraga sinu seade, sidevõrk ja teenuse <a href="index.html#server">serverid</a>. Pildi suurus, vaatamise kestus ning kasutatav seade mõjutavad andmemahtu ja energiakulu.</p>
+        </div>
+        <aside class="stat" aria-label="Võtmenumber">
+          <strong class="stat-value">27%</strong>
+          <p>YouTube’i videovaatamistest moodustas muusikakategooria uuringus kasutatud andmetel.</p>
+          <a href="https://doi.org/10.1145/3290605.3300627">Allikas: Preist jt (2019)</a>
+        </aside>
+      </section>
+      <nav class="on-page" aria-label="Sellel teemalehel">
+        <ul class="nav-list" role="list">
+          <li><a href="#faktid">Kas teadsid?</a></li>
+          <li><a href="#skeem">Kuhu kulub?</a></li>
+          <li><a href="#soovitused">Mida teha?</a></li>
+
+          <li><a href="#kontrolli">Kontrolli end</a></li>
+          <li><a href="#allikad">Allikad</a></li>
+        </ul>
+      </nav>
+    </div>
+    <section class="topic-section soft" id="faktid" aria-labelledby="faktide-pealkiri">
+      <div class="wrap">
+        <h2 id="faktide-pealkiri">Kas teadsid?</h2>
+        <p>Ava kaart, et lugeda selgitust.</p>
+        <ul class="fact-grid" role="list">
+          <li>
+            <details>
+              <summary>Muusikat kuulates liigub ka pilt</summary>
+              <div class="disclosure-body"><p>Kui video mängib muusika taustal, võib seade vastu võtta pildiandmeid ka siis, kui pilti ei vaadata. Ainult heli edastav teenus väldib seda andmeliiklust.</p><p><a href="https://doi.org/10.1145/3290605.3300627">Loe selle fakti allikat</a></p></div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>Pildikvaliteet muudab andmemahtu</summary>
+              <div class="disclosure-body"><p>Kõrgem eraldusvõime vajab üldjuhul suuremat andmemahtu. Mõju sõltub ka video pakkimisest, vaatamise kestusest ja seadmest.</p><p><a href="https://arxiv.org/abs/2401.09854">Loe selle fakti allikat</a></p></div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>Kaamera tasub siduda eesmärgiga</summary>
+              <div class="disclosure-body"><p>Veebikoosolekul on pilt vajalik näiteks esinemisel või viipekeele kasutamisel. Kui osalemiseks piisab helist, vähendab kaamera väljalülitamine videoliiklust.</p><p><a href="https://arxiv.org/abs/2601.06045">Loe selle fakti allikat</a></p></div>
+            </details>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="topic-section" id="skeem" aria-labelledby="skeemi-pealkiri">
+      <div class="wrap">
+        <h2 id="skeemi-pealkiri">Kuhu kulub?</h2>
+        <p>Voogedastuse iga etapp kasutab eri seadmeid ja taristut.</p>
+        <ol class="flow" role="list">
+          <li>
+            <details>
+              <summary>Server</summary>
+              <div class="disclosure-body"><p>Teenusepakkuja salvestab samast videost eri kvaliteediga versioone ja saadab sobiva versiooni sinu seadmesse.</p></div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>Sidevõrk</summary>
+              <div class="disclosure-body"><p>Võrk edastab pildi ja heli andmepakettidena. Suurema bitikiiruse korral liigub sama aja jooksul rohkem andmeid.</p></div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>Ekraan ja kõlar</summary>
+              <div class="disclosure-body"><p>Seade töötleb andmed pildiks ja heliks. Energiakulu sõltub muu hulgas ekraani suurusest, heledusest ja vaatamise kestusest.</p></div>
+            </details>
+          </li>
+        </ol>
+      </div>
+    </section>
+    <section class="topic-section soft" id="soovitused" aria-labelledby="soovituste-pealkiri">
+      <div class="wrap">
+        <h2 id="soovituste-pealkiri">Mida teha?</h2>
+        <div class="accordion">
+            <details>
+              <summary>Vali vajalik pildikvaliteet</summary>
+              <div class="disclosure-body"><p>Kasuta telefonis või loengusalvestist vaadates kvaliteeti, millega tekst ja joonised jäävad loetavaks.</p></div>
+            </details>
+            <details>
+              <summary>Lülita automaatesitus välja</summary>
+              <div class="disclosure-body"><p>Vali järgmine video ise. Kui vajad ainult heli, kasuta helisalvestist või teenuse helirežiimi.</p></div>
+            </details>
+            <details>
+              <summary>Lepi kokku kaamera kasutus</summary>
+              <div class="disclosure-body"><p>Arvestage rühmaga, millal aitab pilt suhelda või õppida ning millal piisab helist.</p></div>
+            </details>
+        </div>
+      </div>
+    </section>
+    <section class="topic-section" id="kontrolli" aria-labelledby="kontrolli-pealkiri">
+      <div class="wrap">
+        <h2 id="kontrolli-pealkiri">Kontrolli end</h2>
+        <p>Vali iga küsimuse juures üks vastus.</p>
+        <form class="quiz" aria-label="Enesekontroll" hidden>
+          <fieldset data-answer="0" data-explanation="Kvaliteet peaks vastama ülesandele ja ligipääsetavuse vajadustele.">
+            <legend>1. Millal sobib valida väiksem video eraldusvõime?</legend>
+            <label class="option"><input type="radio" name="kusimus-1" value="0" required> Kui vajalik tekst ja joonised jäävad loetavaks.</label>
+            <label class="option"><input type="radio" name="kusimus-1" value="1" required> Alati, ka siis, kui slaidide tekst muutub loetamatuks.</label>
+            <p class="feedback"></p>
+          </fieldset>
+          <fieldset data-answer="1" data-explanation="Helisalvestis edastab heli ilma videoandmeteta.">
+            <legend>2. Mida kasutada siis, kui tahad loengut ainult kuulata?</legend>
+            <label class="option"><input type="radio" name="kusimus-2" value="0" required> Videot kõrgeima kvaliteediga.</label>
+            <label class="option"><input type="radio" name="kusimus-2" value="1" required> Helisalvestist, kui see on saadaval.</label>
+            <p class="feedback"></p>
+          </fieldset>
+          <fieldset data-answer="0" data-explanation="Automaatesituse seade määrab, kas järgmine video alustab ise.">
+            <legend>3. Mida muudab automaatesituse väljalülitamine?</legend>
+            <label class="option"><input type="radio" name="kusimus-3" value="0" required> Järgmine video käivitub sinu valikul.</label>
+            <label class="option"><input type="radio" name="kusimus-3" value="1" required> Eelmise video fail kustutatakse teenusest.</label>
+            <p class="feedback"></p>
+          </fieldset>
+          <div class="actions">
+            <button type="submit" class="button">Kontrolli vastuseid</button>
+            <button type="reset" class="button secondary">Alusta uuesti</button>
+          </div>
+          <p class="quiz-result" role="status"></p>
+        </form>
+        <noscript>
+          <div class="accordion">
+            <details>
+              <summary>Millal sobib valida väiksem video eraldusvõime?</summary>
+              <div class="disclosure-body"><p><strong>Kui vajalik tekst ja joonised jäävad loetavaks.</strong> Kvaliteet peaks vastama ülesandele ja ligipääsetavuse vajadustele.</p></div>
+            </details>
+            <details>
+              <summary>Mida kasutada siis, kui tahad loengut ainult kuulata?</summary>
+              <div class="disclosure-body"><p><strong>Helisalvestist, kui see on saadaval.</strong> Helisalvestis edastab heli ilma videoandmeteta.</p></div>
+            </details>
+            <details>
+              <summary>Mida muudab automaatesituse väljalülitamine?</summary>
+              <div class="disclosure-body"><p><strong>Järgmine video käivitub sinu valikul.</strong> Automaatesituse seade määrab, kas järgmine video alustab ise.</p></div>
+            </details>
+          </div>
+        </noscript>
+      </div>
+    </section>
+    <section class="topic-section soft" id="allikad" aria-labelledby="allikate-pealkiri">
+      <div class="wrap">
+        <h2 id="allikate-pealkiri">Allikad</h2>
+        <div class="accordion">
+            <details>
+              <summary>Vaata viiteid</summary>
+              <div class="disclosure-body"><ul class="references">
+                <li><span lang="en">Preist, C., Schien, D., &amp; Shabajee, P. (2019). Evaluating sustainable interaction design of digital services: The case of YouTube. <cite>Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems, 1–12.</cite></span><br><a class="reference-link" href="https://doi.org/10.1145/3290605.3300627">https://doi.org/10.1145/3290605.3300627</a></li>
+                <li><span lang="en">Afzal, S., Mehran, N., Ourimi, Z. A., Tashtarian, F., Amirpour, H., Prodan, R., &amp; Timmerer, C. (2024). A survey on energy consumption and environmental impact of video streaming [Eeltrükk]. <cite>arXiv.</cite></span><br><a class="reference-link" href="https://arxiv.org/abs/2401.09854">https://arxiv.org/abs/2401.09854</a></li>
+                <li><span lang="en">Mortas, F. (2026). Assessing the carbon footprint of virtual meetings: A quantitative analysis of camera usage [Eeltrükk]. <cite>arXiv.</cite></span><br><a class="reference-link" href="https://arxiv.org/abs/2601.06045">https://arxiv.org/abs/2601.06045</a></li>
+              </ul></div>
+            </details>
+        </div>
+      </div>
+    </section>
+    <nav class="wrap" aria-label="Teemade vahel liikumine">
+      <ul class="page-links" role="list">
+        <li><a rel="prev" href="e-post.html">Eelmine teema: E-post</a></li>
+        <li><a href="index.html#teemad">Kõik teemad</a></li>
+        <li><a rel="next" href="sotsiaalmeedia.html">Järgmine teema: Sotsiaalmeedia</a></li>
+      </ul>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Tallinna Ülikooli ELU projekt<br>Uuendatud <time datetime="2026-12-03">3. detsembril 2026</time></p>
+      <ul class="footer-links" role="list">
+        <li><a href="https://elu.tlu.ee/et/projektid/digiprugi-kasiraamat-tlu-le">Projekti tutvustus</a></li>
+        <li><a href="mailto:elu@tlu.ee">ELU kontakt</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
