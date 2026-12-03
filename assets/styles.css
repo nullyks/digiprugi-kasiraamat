@@ -206,6 +206,7 @@ p + p { margin-top: 1em; }
 .stat p { margin-block: .35rem .25rem; }
 .stat a { font-size: .9rem; }
 .topic-section { padding-block: clamp(2.4rem, 5vw, 4rem); border-top: 1px solid var(--line); }
+.topic-section:is(#faktid, #soovitused, #kontrolli) > .wrap { max-width: 46rem; }
 .topic-section h2 { margin-bottom: 1rem; }
 .topic-section > .wrap > p { max-width: 72ch; }
 .on-page { border-top: 1px solid var(--line); padding-block: .4rem; }
