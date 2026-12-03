@@ -157,7 +157,7 @@ p + p { margin-top: 1em; }
   text-decoration: none;
 }
 .topic-card:hover, .topic-card:focus-visible { border-color: var(--red-dark); background: var(--pink); }
-.topic-card-image { width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: contain; background: #e4eaf0; }
+.topic-card-image { width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; background: #e4eaf0; }
 .topic-card-copy { display: grid; align-content: start; gap: .4rem; position: relative; padding: 1rem 2rem 1.2rem 1.1rem; }
 .topic-card-copy::after {
   content: "";
@@ -174,7 +174,7 @@ p + p { margin-top: 1em; }
 .topic-card:hover strong { text-decoration: underline; text-underline-offset: .16em; }
 .topic-card-description { max-width: 37ch; color: var(--muted); font-size: .98rem; }
 .topic-grid > li:last-child .topic-card { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: 1fr; }
-.topic-grid > li:last-child .topic-card-image { height: 100%; }
+.topic-grid > li:last-child .topic-card-image { height: 100%; object-position: 68% center; }
 .topic-grid > li:last-child .topic-card-copy { align-content: center; }
 .topic-grid > li:last-child .topic-card-copy::after { top: 50%; }
 .icon { flex: 0 0 auto; width: 1.8rem; height: 1.8rem; color: var(--red); }
