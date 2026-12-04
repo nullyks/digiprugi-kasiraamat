@@ -206,14 +206,15 @@ p + p { margin-top: 1em; }
 .stat p { margin-block: .35rem .25rem; }
 .stat a { font-size: .9rem; }
 .topic-section { padding-block: clamp(2.4rem, 5vw, 4rem); border-top: 1px solid var(--line); }
-.topic-section:is(#faktid, #soovitused, #kontrolli) > .wrap { max-width: 46rem; }
+.topic-section:is(#faktid, #soovitused, #kontrolli) { padding-block: clamp(1.5rem, 3vw, 2.25rem); }
 .topic-section h2 { margin-bottom: 1rem; }
+.topic-section:is(#faktid, #soovitused, #kontrolli) h2 { margin-bottom: .65rem; }
 .topic-section > .wrap > p { max-width: 72ch; }
 .on-page { border-top: 1px solid var(--line); padding-block: .4rem; }
 .on-page a { color: var(--red-dark); text-decoration-color: currentColor; }
 
 .fact-grid, .flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.15rem; margin-top: 1.3rem; }
-.fact-grid { align-items: start; }
+.fact-grid { align-items: start; row-gap: .75rem; margin-top: .8rem; }
 .fact-grid details, .flow details, .accordion details {
   border: 1px solid var(--strong-line);
   background: var(--paper);
@@ -300,6 +301,7 @@ summary:hover { background: var(--pink); }
 }
 .switcher-options button:hover, .switcher-options button[aria-pressed="true"] { background: var(--red-dark); color: var(--paper); }
 .switcher-panel > h3 { margin-bottom: .75rem; }
+#soovitused .switcher-options, #soovitused .switcher-panel > h3 { margin-bottom: .55rem; }
 .switcher-panel + .switcher-panel { margin-top: 1.2rem; }
 .switcher-panel[hidden] + .switcher-panel { margin-top: 0; }
 .scenario-step {
@@ -345,7 +347,8 @@ summary:hover { background: var(--pink); }
 .data-scale { display: flex; justify-content: space-between; color: var(--muted); font-size: .82rem; padding-top: .2rem; }
 .data-source { font-size: .9rem; margin-top: .9rem; padding-top: .7rem; border-top: 1px solid var(--line); }
 .quiz { max-width: 53rem; }
-.quiz fieldset { min-width: 0; margin: 1.2rem 0 0; padding: .55rem 0 1rem; border: 0; border-bottom: 1px solid var(--line); }
+.quiz fieldset { min-width: 0; margin: .85rem 0 0; padding: .35rem 0 .65rem; border: 0; border-bottom: 1px solid var(--line); }
+.quiz .actions { margin-top: 1rem; }
 .quiz legend { padding: 0; font-weight: 700; }
 .option { display: flex; align-items: center; gap: .65rem; min-height: 2.75rem; padding: .35rem .5rem; cursor: pointer; }
 .option:hover, .option:focus-within { background: var(--pink); }
